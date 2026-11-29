@@ -1,28 +1,28 @@
 {
   "files": {
     "hagezi/dns-blocklists/wildcard/pro-onlydomains.txt": {
-      "revision": "fa79f66d98f842d2d688d8b24ed1914299915068",
-      "sha256": "22ef975feeb2df9cd61e2de71dd5e004cc96533626568c643ed1a0106252be50",
-      "bytes": 4819281,
-      "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/fa79f66d98f842d2d688d8b24ed1914299915068/wildcard/pro-onlydomains.txt"
+      "revision": "9db13a14fba170fd3feafa793f987cd6e64c6fe0",
+      "sha256": "b7b682b09aff111b48b8c48bcb5c557c8fb05e5c1bbff1f514fd8266276a703e",
+      "bytes": 4823266,
+      "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/9db13a14fba170fd3feafa793f987cd6e64c6fe0/wildcard/pro-onlydomains.txt"
     },
     "AdguardTeam/AdGuardSDNSFilter/Filters/filter.txt": {
-      "revision": "ff7e2d5ad6be45f546ee734ea6f245fbe347814b",
-      "sha256": "613ed445e8b2cdcaf71b3610c744ebe770edf8b834edc5fda38fb276ef2470d0",
-      "bytes": 4792174,
-      "url": "https://raw.githubusercontent.com/AdguardTeam/AdGuardSDNSFilter/ff7e2d5ad6be45f546ee734ea6f245fbe347814b/Filters/filter.txt"
+      "revision": "6277ebcdcb96dbd7571f8fbd1a12270177f12bb0",
+      "sha256": "256f3c071ffbe8d41a050d7de44447c72d5ad2a981c29ea8834b80373cd1d69d",
+      "bytes": 4796867,
+      "url": "https://raw.githubusercontent.com/AdguardTeam/AdGuardSDNSFilter/6277ebcdcb96dbd7571f8fbd1a12270177f12bb0/Filters/filter.txt"
     },
     "easylist/easylist/easylist/easylist_adservers.txt": {
-      "revision": "8b6f29040ea829c9a1975489358092c5289d27ff",
-      "sha256": "25816fda19c91240c853325acc356b0f2fc6c3470be28add9f1a24c6aa3b7c17",
-      "bytes": 1008063,
-      "url": "https://raw.githubusercontent.com/easylist/easylist/8b6f29040ea829c9a1975489358092c5289d27ff/easylist/easylist_adservers.txt"
+      "revision": "89a9d5219fe5abf0b89f6f7a82414bd8e3ed5d7a",
+      "sha256": "b57473245c331c7c6a2d991ff906a1f4fa73e8d4c0567d42abe16cf1e1a632cd",
+      "bytes": 1012326,
+      "url": "https://raw.githubusercontent.com/easylist/easylist/89a9d5219fe5abf0b89f6f7a82414bd8e3ed5d7a/easylist/easylist_adservers.txt"
     },
     "easylist/easylist/easylist/easylist_adservers_popup.txt": {
-      "revision": "65568059a4be28e1b885e78eaff8a64dcbb1d66a",
-      "sha256": "21f5e143084f1385122bd4cbfcf18913dffdf0cfab341ecb0fc4369391edf7d9",
-      "bytes": 57786,
-      "url": "https://raw.githubusercontent.com/easylist/easylist/65568059a4be28e1b885e78eaff8a64dcbb1d66a/easylist/easylist_adservers_popup.txt"
+      "revision": "89a9d5219fe5abf0b89f6f7a82414bd8e3ed5d7a",
+      "sha256": "56a03c36de19a3dd6d7671a8278869915c88ac1b404ecfeab1a7c955e8c80445",
+      "bytes": 57993,
+      "url": "https://raw.githubusercontent.com/easylist/easylist/89a9d5219fe5abf0b89f6f7a82414bd8e3ed5d7a/easylist/easylist_adservers_popup.txt"
     },
     "easylist/easylist/easyprivacy/easyprivacy_trackingservers.txt": {
       "revision": "85ffebca7d470897f183c55b18476beae0fe609f",
@@ -37,16 +37,16 @@
       "url": "https://raw.githubusercontent.com/easylist/easylist/85ffebca7d470897f183c55b18476beae0fe609f/easyprivacy/easyprivacy_trackingservers_international.txt"
     },
     "easylist/easylist/easylist/easylist_allowlist.txt": {
-      "revision": "85ffebca7d470897f183c55b18476beae0fe609f",
-      "sha256": "2d1b55a19740fa573c56a370673db379444da1553579dfe12ca9777ef71ac75f",
-      "bytes": 44576,
-      "url": "https://raw.githubusercontent.com/easylist/easylist/85ffebca7d470897f183c55b18476beae0fe609f/easylist/easylist_allowlist.txt"
+      "revision": "89a9d5219fe5abf0b89f6f7a82414bd8e3ed5d7a",
+      "sha256": "bde64b1d292b91dfe5769e1adacad7a43179b76647a159cbc1e8a852de6782ea",
+      "bytes": 44642,
+      "url": "https://raw.githubusercontent.com/easylist/easylist/89a9d5219fe5abf0b89f6f7a82414bd8e3ed5d7a/easylist/easylist_allowlist.txt"
     },
     "easylist/easylist/easyprivacy/easyprivacy_allowlist.txt": {
-      "revision": "8b6f29040ea829c9a1975489358092c5289d27ff",
-      "sha256": "0a1dfaf233bccd19ad1728fb3d2d18de2c63b62e55b9700f4445947bcf4bc1d2",
-      "bytes": 52469,
-      "url": "https://raw.githubusercontent.com/easylist/easylist/8b6f29040ea829c9a1975489358092c5289d27ff/easyprivacy/easyprivacy_allowlist.txt"
+      "revision": "89a9d5219fe5abf0b89f6f7a82414bd8e3ed5d7a",
+      "sha256": "1528e57fa5f01fca7b1ff51c873934142c412a6e3d94cfa6a2ace632512f91f8",
+      "bytes": 52525,
+      "url": "https://raw.githubusercontent.com/easylist/easylist/89a9d5219fe5abf0b89f6f7a82414bd8e3ed5d7a/easyprivacy/easyprivacy_allowlist.txt"
     },
     "easylist/easylist/easyprivacy/easyprivacy_allowlist_international.txt": {
       "revision": "ab0758d9e12b84056c2dfb7aa45b5a0dd50acade",
@@ -91,16 +91,16 @@
       "url": "https://raw.githubusercontent.com/AdguardTeam/cname-trackers/151c9614ab53005f90330f890b25b3a2ebf1a70a/data/combined_disguised_mail_trackers_justdomains.txt"
     },
     "publicsuffix/list/public_suffix_list.dat": {
-      "revision": "5138c39538e3a32be452e7b3cb0fe68d2ce3e40a",
-      "sha256": "92bb44fa2f00c134a669a60afaaace0ba2a60910e961192674baee810a3dd464",
-      "bytes": 345889,
-      "url": "https://raw.githubusercontent.com/publicsuffix/list/5138c39538e3a32be452e7b3cb0fe68d2ce3e40a/public_suffix_list.dat"
+      "revision": "a41d76414645d0089818616ea680f45238f35c83",
+      "sha256": "09b3c047888590d40e413a2e8a80beeb7a482c3c3b17be93d70210bcfec5a6c4",
+      "bytes": 346114,
+      "url": "https://raw.githubusercontent.com/publicsuffix/list/a41d76414645d0089818616ea680f45238f35c83/public_suffix_list.dat"
     }
   },
   "counts": {
-    "suffix": 343272,
-    "exact": 3568,
+    "suffix": 343663,
+    "exact": 3552,
     "exceptions": 121,
-    "supplemental_exact": 688
+    "supplemental_exact": 672
   }
 }

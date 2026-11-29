@@ -20,8 +20,8 @@
       "domain_regex_set": 10
     },
     "ads": {
-      "domain_suffix_set": 343272,
-      "domain_set": 3568
+      "domain_suffix_set": 343663,
+      "domain_set": 3552
     },
     "proxy-priority": {
       "domain_suffix_set": 2105,
@@ -56,7 +56,7 @@
   "validation": "Static checks only, not Egern core/device validation",
   "apns_note": "Six TCP/port/IP conditions are defined in templates/egern.yaml; apple-proxy.yaml contains the domain rules.",
   "source_files": {
-    "ads.yaml": "090d78bfbf1dc06b4bbbf216208dfdb19306744b72c7266bc1bcc5e37e3f1f3e",
+    "ads.yaml": "e07febe9822166dc891547801ed88ec58e37fa24c83abcf5cbed8992d35ae32c",
     "ads-custom.yaml": "f1f907268a90ec0df384cfe339f2643f6a1fb9f32000cc7ee47dea9ed2afd698",
     "ads-exceptions.yaml": "1ae134ebd8b84732d82eec697ddcd3dcbf9f718d5186e141c4d4a4709e713aa5",
     "apple-direct.yaml": "5d99b70658fdedb423af0d94bd5dc39404c218dad325a9a715837da30c5ae0a8",
@@ -69,7 +69,7 @@
     "apple-proxy.yaml": "c1e25b42328ded66eeed581e918f58634e72e9ceab0af49224b28c050ec1d100",
     "cn-services.yaml": "3edc17d2c4bdfabe5c7925f6deef90dbc0289cc4475aae2521c28cddf15a24be",
     "ads-exceptions.yaml": "043987028f5945533dcde0321ab2664d0e26649cf765b76c9f556aabaa9b3466",
-    "ads.yaml": "4fc98c619a599c6d61f60f19d35aeffe8c0dfd654b60ec016ecf8411636807f4",
+    "ads.yaml": "7b0ff2ee8878c8bf603f13635f7d89bc59e2697be504f1b358c94d7580d4b86d",
     "proxy-priority.yaml": "3d3f814b19c8d6d62265d6f4aa49d64a25b87e883c1274ec35cd9249b27bb472",
     "foreign-proxy.yaml": "9f52585f83cad649347b959a8eb9c0c6d8e49c8587ec61f84ebfb0949c2448bd",
     "foreign-general.yaml": "4897ad4657b8b94f14ea6feb01123c7b5fd9315e4637887d85ff01f30232d962",
