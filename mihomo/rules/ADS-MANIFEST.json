@@ -2,26 +2,26 @@
   "snapshot_date_utc": "2026-11-29",
   "sources": [
     {
-      "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/9db13a14fba170fd3feafa793f987cd6e64c6fe0/wildcard/pro-onlydomains.txt",
-      "sha256": "b7b682b09aff111b48b8c48bcb5c557c8fb05e5c1bbff1f514fd8266276a703e",
+      "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/c21b245543f9890b1e5dba28a32a4025786239ab/wildcard/pro-onlydomains.txt",
+      "sha256": "ab133047332aba97a92f2b787bd0971e9dcd98563ce3bcf2d7f228d6aa317ae1",
       "url_kind": "immutable_git_revision",
       "immutable_revision_verified": true,
       "snapshot_cache_name": "hagezi.txt",
-      "snapshot_size_bytes": 4823266,
-      "commit": "9db13a14fba170fd3feafa793f987cd6e64c6fe0"
+      "snapshot_size_bytes": 4665142,
+      "commit": "c21b245543f9890b1e5dba28a32a4025786239ab"
     },
     {
-      "url": "https://raw.githubusercontent.com/AdguardTeam/AdGuardSDNSFilter/6277ebcdcb96dbd7571f8fbd1a12270177f12bb0/Filters/filter.txt",
-      "sha256": "256f3c071ffbe8d41a050d7de44447c72d5ad2a981c29ea8834b80373cd1d69d",
+      "url": "https://raw.githubusercontent.com/AdguardTeam/AdGuardSDNSFilter/759b2d2a504740cd4ac097f19947457a2e0f0432/Filters/filter.txt",
+      "sha256": "401473ea7f4c919cf8948b097aa8de9c051cad346990c403d407987e213458e1",
       "url_kind": "immutable_git_revision",
       "immutable_revision_verified": true,
       "snapshot_cache_name": "adguard.txt",
-      "snapshot_size_bytes": 4796867,
-      "commit": "6277ebcdcb96dbd7571f8fbd1a12270177f12bb0"
+      "snapshot_size_bytes": 4800034,
+      "commit": "759b2d2a504740cd4ac097f19947457a2e0f0432"
     }
   ],
   "outputs": {
-    "ads.yaml": "e07febe9822166dc891547801ed88ec58e37fa24c83abcf5cbed8992d35ae32c",
+    "ads.yaml": "5d8a7ee3f59f06726313f09026c381d04f63612476c42fae6c1dd8db298356e5",
     "ads-exceptions.yaml": "1ae134ebd8b84732d82eec697ddcd3dcbf9f718d5186e141c4d4a4709e713aa5"
   },
   "notes": [
