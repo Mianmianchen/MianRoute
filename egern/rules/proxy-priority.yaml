@@ -1462,6 +1462,7 @@ domain_suffix_set:
 - gateway.dev
 - gbiz
 - gcr.io
+- gemma.ai
 - gerritcodereview.com
 - get.app
 - get.dev
@@ -2106,6 +2107,7 @@ domain_suffix_set:
 - aboutamazon.cn
 domain_set:
 - venmo.s3.amazonaws.com
+- aurora-customization-usw2.lithium.com
 - azuremigrate.download.prss.microsoft.com
 - azuremigratetest.download.prss.microsoft.com
 - azurestackhub.download.prss.microsoft.com
