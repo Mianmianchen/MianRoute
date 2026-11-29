@@ -1,0 +1,78 @@
+name: Sync Egern rules from Mihomo
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'mihomo/rules/apple-direct.yaml'
+      - 'mihomo/rules/apple-proxy.yaml'
+      - 'mihomo/rules/cn-services.yaml'
+      - 'mihomo/rules/foreign-proxy.yaml'
+      - 'mihomo/rules/ads-exceptions.yaml'
+      - 'egern/build-rules.py'
+      - '.github/workflows/sync-egern-rules.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-egern-rules
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install PyYAML
+        run: pip install --no-cache-dir PyYAML==6.0.3
+
+      - name: Download upstream geosite.dat
+        run: |
+          curl -fsSL \
+            -o /tmp/geosite.dat \
+            https://github.com/XTLS/Xray-rules-dat/releases/latest/download/geosite.dat
+
+      - name: Rebuild Egern rules from Mihomo sources
+        run: |
+          python3 egern/build-rules.py \
+            --mihomo-dir mihomo/rules \
+            --geosite /tmp/geosite.dat \
+            --geosite-source https://github.com/XTLS/Xray-rules-dat/releases/latest/download/geosite.dat \
+            --output egern/rules
+
+      - name: Validate generated YAML and manifest
+        run: |
+          python3 - <<'PY'
+          import json, pathlib, yaml
+
+          for p in sorted(pathlib.Path("egern/rules").glob("*.yaml")):
+              with p.open("r", encoding="utf-8") as f:
+                  data = yaml.safe_load(f)
+              assert isinstance(data, dict) and len(data) > 0, f"Invalid YAML: {p}"
+
+          manifest = pathlib.Path("egern/BUILD-MANIFEST.json")
+          if manifest.exists():
+              json.loads(manifest.read_text(encoding="utf-8"))
+          print("Validation passed.")
+          PY
+
+      - name: Commit and push if changed
+        run: |
+          if git diff --quiet -- egern/; then
+            echo "No Egern rule changes to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add egern/rules/ egern/BUILD-MANIFEST.json
+          git commit -m "Sync Egern rules from Mihomo sources"
+          git push origin HEAD:main
