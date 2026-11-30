@@ -1,28 +1,28 @@
 {
   "files": {
     "hagezi/dns-blocklists/wildcard/pro-onlydomains.txt": {
-      "revision": "c21b245543f9890b1e5dba28a32a4025786239ab",
-      "sha256": "ab133047332aba97a92f2b787bd0971e9dcd98563ce3bcf2d7f228d6aa317ae1",
-      "bytes": 4665142,
-      "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/c21b245543f9890b1e5dba28a32a4025786239ab/wildcard/pro-onlydomains.txt"
+      "revision": "f02fbaa3f498217b51e2cace7423e292c6b6c5ea",
+      "sha256": "a6e5fc3a8944116cf98ddf05fb2f923676ce58d1dbeb4cf035d25f31ddb84503",
+      "bytes": 4549065,
+      "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/f02fbaa3f498217b51e2cace7423e292c6b6c5ea/wildcard/pro-onlydomains.txt"
     },
     "AdguardTeam/AdGuardSDNSFilter/Filters/filter.txt": {
-      "revision": "759b2d2a504740cd4ac097f19947457a2e0f0432",
-      "sha256": "401473ea7f4c919cf8948b097aa8de9c051cad346990c403d407987e213458e1",
-      "bytes": 4800034,
-      "url": "https://raw.githubusercontent.com/AdguardTeam/AdGuardSDNSFilter/759b2d2a504740cd4ac097f19947457a2e0f0432/Filters/filter.txt"
+      "revision": "cba6ad8a00ca043e1c6725364a559aa4bb56c450",
+      "sha256": "d328523a9ab7353a0d5fb84aff5572de95a596e276267593aab0a2ccf73e1c31",
+      "bytes": 4781128,
+      "url": "https://raw.githubusercontent.com/AdguardTeam/AdGuardSDNSFilter/cba6ad8a00ca043e1c6725364a559aa4bb56c450/Filters/filter.txt"
     },
     "easylist/easylist/easylist/easylist_adservers.txt": {
-      "revision": "a6997eac7e95f8eb57637bd625652811a2db288d",
-      "sha256": "af16432cab7de6a73cbea8f4456f9e864319880720871c45226f1cb4e263eb71",
-      "bytes": 1015867,
-      "url": "https://raw.githubusercontent.com/easylist/easylist/a6997eac7e95f8eb57637bd625652811a2db288d/easylist/easylist_adservers.txt"
+      "revision": "b5d7870468edb78541d1e41c0d874ed74ebd9b4c",
+      "sha256": "4b24dac5891b8379e2c8eb8eab14d59bd85e32aa8ab0794cddcdda09c71e1465",
+      "bytes": 996434,
+      "url": "https://raw.githubusercontent.com/easylist/easylist/b5d7870468edb78541d1e41c0d874ed74ebd9b4c/easylist/easylist_adservers.txt"
     },
     "easylist/easylist/easylist/easylist_adservers_popup.txt": {
-      "revision": "89a9d5219fe5abf0b89f6f7a82414bd8e3ed5d7a",
-      "sha256": "56a03c36de19a3dd6d7671a8278869915c88ac1b404ecfeab1a7c955e8c80445",
-      "bytes": 57993,
-      "url": "https://raw.githubusercontent.com/easylist/easylist/89a9d5219fe5abf0b89f6f7a82414bd8e3ed5d7a/easylist/easylist_adservers_popup.txt"
+      "revision": "b5d7870468edb78541d1e41c0d874ed74ebd9b4c",
+      "sha256": "0dbdafe1e277ead1d428bfeabaeb013a9d8c2965996e5d6d009e345d0f20d985",
+      "bytes": 58065,
+      "url": "https://raw.githubusercontent.com/easylist/easylist/b5d7870468edb78541d1e41c0d874ed74ebd9b4c/easylist/easylist_adservers_popup.txt"
     },
     "easylist/easylist/easyprivacy/easyprivacy_trackingservers.txt": {
       "revision": "85ffebca7d470897f183c55b18476beae0fe609f",
@@ -43,10 +43,10 @@
       "url": "https://raw.githubusercontent.com/easylist/easylist/89a9d5219fe5abf0b89f6f7a82414bd8e3ed5d7a/easylist/easylist_allowlist.txt"
     },
     "easylist/easylist/easyprivacy/easyprivacy_allowlist.txt": {
-      "revision": "89a9d5219fe5abf0b89f6f7a82414bd8e3ed5d7a",
-      "sha256": "1528e57fa5f01fca7b1ff51c873934142c412a6e3d94cfa6a2ace632512f91f8",
-      "bytes": 52525,
-      "url": "https://raw.githubusercontent.com/easylist/easylist/89a9d5219fe5abf0b89f6f7a82414bd8e3ed5d7a/easyprivacy/easyprivacy_allowlist.txt"
+      "revision": "b5d7870468edb78541d1e41c0d874ed74ebd9b4c",
+      "sha256": "8896840582956ba7295395a128b3af8f8d59e6b94225ede0e59a4610cfdf2d89",
+      "bytes": 52581,
+      "url": "https://raw.githubusercontent.com/easylist/easylist/b5d7870468edb78541d1e41c0d874ed74ebd9b4c/easyprivacy/easyprivacy_allowlist.txt"
     },
     "easylist/easylist/easyprivacy/easyprivacy_allowlist_international.txt": {
       "revision": "ab0758d9e12b84056c2dfb7aa45b5a0dd50acade",
@@ -98,9 +98,9 @@
     }
   },
   "counts": {
-    "suffix": 336746,
-    "exact": 3496,
+    "suffix": 330353,
+    "exact": 3561,
     "exceptions": 121,
-    "supplemental_exact": 616
+    "supplemental_exact": 681
   }
 }
