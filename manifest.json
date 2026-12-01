@@ -29,8 +29,8 @@
   },
   "merged_enterprise_ipv4_prefixes": 1308,
   "geoip_asset": {
-    "url": "https://github.com/XTLS/Xray-rules-dat/releases/download/20261129235146/geoip-full.dat.gz",
-    "digest": "sha256:42fa2700ec3aeb0703ccf55230214033cf29e7cb6579858b8d2563c2d1c567b2"
+    "url": "https://github.com/XTLS/Xray-rules-dat/releases/download/20261201082741/geoip-full.dat.gz",
+    "digest": "sha256:ddb0514cfe9165e5d82613aa293b50d5f03387f8b8539986fd5f4bbfb93a4086"
   },
   "public_rule_sha256": {
     "ads.yaml": "c7c0ee99815c6c33e9308f7912c11bdd263743ff9d94fbc5bb6911cfcc8399fc",
@@ -46,7 +46,7 @@
   },
   "output_sha256": {
     "mianroute-site.dat": "76cf24ae8411958ad51bf42d1a6fc8dc9fe982b876092aea162c81b400a5436c",
-    "mianroute-ip.dat": "d17d6763d1a14ad0cba8d206228aa7d7e00cf016cf50b29dfe8f577fd768fbe3",
+    "mianroute-ip.dat": "95f60a733d4abacc08af1bcc33bf97096c31793d76b02aef88828d5b58c98dd9",
     "routing.json": "a1cc20d753c2d10662b2fe49491b30d2a0a158c242fd3595bd39f2f6594339f3"
   }
 }
