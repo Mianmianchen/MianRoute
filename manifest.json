@@ -1,10 +1,10 @@
 {
-  "asn_revision": "0bb4d9952407c168e9e14b49b7d10c8484e95af7",
+  "asn_revision": "94e0077cb8fefb2508fada51fb5fc7ff0bf2908a",
   "asn_source": "https://github.com/ipverse/as-ip-blocks",
   "announced_ipv4_prefix_counts": {
     "24429": 257,
     "37963": 102,
-    "45102": 196,
+    "45102": 195,
     "134963": 90,
     "203513": 1,
     "45090": 78,
@@ -15,7 +15,7 @@
     "131486": 4,
     "137753": 5,
     "137787": 1,
-    "38365": 33,
+    "38365": 35,
     "55967": 18,
     "59025": 0,
     "63619": 0,
@@ -27,26 +27,26 @@
     "139799": 1,
     "133865": 12
   },
-  "merged_enterprise_ipv4_prefixes": 1294,
+  "merged_enterprise_ipv4_prefixes": 1295,
   "geoip_asset": {
-    "url": "https://github.com/XTLS/Xray-rules-dat/releases/download/20261205004743/geoip-full.dat.gz",
-    "digest": "sha256:5a98bd31db5ba061644319b78b009d323f20c1413a86a5bd8f355496ce04e141"
+    "url": "https://github.com/XTLS/Xray-rules-dat/releases/download/20261205235625/geoip-full.dat.gz",
+    "digest": "sha256:8d7e0174ca1086be7d4f77595af072f85753ccd215439e2d6cf09e8e482d770f"
   },
   "public_rule_sha256": {
     "ads.yaml": "7061422ed2cb311387c7203fb1f221c3e4b133184a0388e7713ece1c8ae5bd9a",
     "ads-exceptions.yaml": "043987028f5945533dcde0321ab2664d0e26649cf765b76c9f556aabaa9b3466",
-    "lan.yaml": "2b83e45c47fd31ccc41acc60891a2e4b7187ada719ca731a29a4678855517c31",
+    "lan.yaml": "cb569db68bfe06af70bf5cc2d89db68fd67f713863b56ada7c8efc5973cc1b02",
     "proxy-priority.yaml": "3d3f814b19c8d6d62265d6f4aa49d64a25b87e883c1274ec35cd9249b27bb472",
     "cn-services.yaml": "3edc17d2c4bdfabe5c7925f6deef90dbc0289cc4475aae2521c28cddf15a24be",
     "foreign-proxy.yaml": "9f52585f83cad649347b959a8eb9c0c6d8e49c8587ec61f84ebfb0949c2448bd",
     "apple-direct.yaml": "a960a2a46c38b6b6ff9de076efc5d347ec4ddaf98da4a8b5c9b93f8e2bc36a91",
     "apple-proxy.yaml": "c1e25b42328ded66eeed581e918f58634e72e9ceab0af49224b28c050ec1d100",
-    "foreign-general.yaml": "4897ad4657b8b94f14ea6feb01123c7b5fd9315e4637887d85ff01f30232d962",
-    "cn-general.yaml": "544fd96acff97104ed1b21cd883bcce816d35cefd703db5bd79df83f33de256e"
+    "foreign-general.yaml": "ce5da96824f7f5dd60fdfdd2296c22abcf3debe816b4f6a747fe85124f798e4a",
+    "cn-general.yaml": "7a089d951e6aff6a036d2e84b617adc1079dee141b661db5334c422e75f533af"
   },
   "output_sha256": {
-    "mianroute-site.dat": "ef8ec5b0d554a1dde68487e7204a0a554f721df0f9db66fc7791048ffa15f31f",
-    "mianroute-ip.dat": "2e92d689a03fa88a8e0fafdf5b1e7a7685e393a5c6310964cb48c0a34fb4874f",
+    "mianroute-site.dat": "bfc639b1a34e0a82d035631062ad372a71cec7da4c0caa13b9d765b6a611ffdf",
+    "mianroute-ip.dat": "49d073ecd1126021be1f73b2a49ca6229e06b0ab4e86aa8b209ac4bfcbb67508",
     "routing.json": "a1cc20d753c2d10662b2fe49491b30d2a0a158c242fd3595bd39f2f6594339f3"
   }
 }
