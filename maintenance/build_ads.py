@@ -42,7 +42,6 @@ INPUTS = {
 LABEL = r"[a-z0-9_](?:[a-z0-9_-]{0,61}[a-z0-9_])?"
 HOST = re.compile(rf"{LABEL}(?:\.{LABEL})+")
 ABP = re.compile(r"\|\|([a-z0-9_.-]+)\^", re.I)
-LEGACY = {"adukwai.com","adkwai.com","open.e.kuaishou.cn","open.e.kuaishou.com","open.kuaishouzt.com","open.kwaizt.com"}
 PURPOSE = re.compile(r"^(?:analytics|telemetry|metrics|tracking|tracker|pixel|beacon|collect)(?:[0-9]*|[-_][a-z0-9_-]+)$")
 REPLACED_EXCEPTIONS = {"ad.10010.com", "www.googleadservices.com", "pagead.l.doubleclick.net"}
 MAIL = re.compile(r"^(?:opens?|pixels?|beacon)(?:[0-9]*|[-_][a-z0-9_-]+)$")
@@ -148,7 +147,7 @@ def main():
     previous = json.loads(LOCK.read_text()) if LOCK.exists() else {}
     if not refresh and not previous:
         parser.error("Initial build requires --refresh")
-    suffix = set(LEGACY)
+    suffix = set()
     exact = set()
     supplement = set()
     sole_host = set()
@@ -207,6 +206,19 @@ def main():
 
     def unsafe_scope(h):
         return h in public or (h not in psl_exceptions and h.partition(".")[2] in wild)
+    custom_path = M / "ads-custom.yaml"
+    custom_data = yaml.load(custom_path.read_bytes(), Loader=yaml.CSafeLoader) or {}
+    custom_payload = custom_data.get("payload")
+    if not isinstance(custom_payload, list):
+        raise ValueError("Invalid ads-custom.yaml payload")
+    for entry in custom_payload:
+        if not isinstance(entry, str) or "," not in entry:
+            raise ValueError(f"Invalid custom ad rule: {entry!r}")
+        kind, value = (part.strip() for part in entry.split(",", 1))
+        host = value.lower()
+        if kind not in ("DOMAIN-SUFFIX", "DOMAIN") or not valid(host) or unsafe_scope(host):
+            raise ValueError(f"Unsupported or unsafe custom ad rule: {entry!r}")
+        (suffix if kind == "DOMAIN-SUFFIX" else exact).add(host)
     suffix = {h for h in suffix if valid(h) and not unsafe_scope(h)}
     # Supplementary hosts are exact even when an upstream can match descendants.
     # Shared parent domains, path rules, wildcard aliases and engagement links keep normal routing.
@@ -255,6 +267,7 @@ def main():
     for filename in manifest["outputs"]:
         emeta["source_files"][filename] = manifest["outputs"][filename]
         emeta["output_sha256"][filename] = digest((E/filename).read_bytes())
+    emeta["source_files"]["ads-custom.yaml"] = digest(custom_path.read_bytes())
     save_json(epath, emeta)
     print("Advertising build:", json.dumps(stats))
 

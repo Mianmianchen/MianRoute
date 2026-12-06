@@ -12,6 +12,6 @@
 
 规则使用 Egern 原生格式。精确域名、后缀、关键词与正则分别保留各自的匹配方式。广告构建与 Mihomo 共用输入，验证两端导出一致。地域分类的快照哈希和导出信息见[构建清单](BUILD-MANIFEST.json)。
 
-重建到临时目录时，用 `python egern/build-rules.py --mihomo-dir mihomo/rules --geosite <GeoSite文件> --output <目录>/rules`。企业 ASN 在 `mihomo/rules/cn-services.yaml` 末尾维护。修改后在同一构建命令加 `--sync-cn-alias`，并将 `--output` 设为 `egern/rules`，同步旧订阅并生成新的 Egern 规则和清单。要记录新快照的出处，可同时传入 `--geosite-source <固定版本URL>`。
+重建到临时目录时，用 `python egern/build-rules.py --mihomo-dir mihomo/rules --geosite <GeoSite文件> --output <目录>/rules`。企业 ASN 在 `mihomo/rules/cn-services.yaml` 末尾维护。修改后将 `--output` 设为 `egern/rules` 重新运行构建命令，即可生成新的 Egern 规则和清单。要记录新快照的出处，可同时传入 `--geosite-source <固定版本URL>`。
 
 [项目使用说明](../README.md) · [广告来源与许可](../mihomo/rules/ADS-SOURCES.md) · [Egern 规则语法](https://egernapp.com/docs/configuration/rules/)

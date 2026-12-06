@@ -9,7 +9,7 @@ on:
       - 'maintenance/*android*.py'
       - '.github/workflows/android-rules.yml'
   workflow_run:
-    workflows: ['Refresh advertising rules']
+    workflows: ['Refresh advertising rules', 'Sync Egern rules from Mihomo']
     types: [completed]
     branches: [main]
   schedule:

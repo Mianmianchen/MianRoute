@@ -10,6 +10,7 @@ on:
       - 'maintenance/build_ads.py'
       - 'maintenance/verify_ads.py'
       - 'maintenance/ad-endpoints.json'
+      - 'mihomo/rules/ads-custom.yaml'
 permissions:
   contents: write
 concurrency:
@@ -17,7 +18,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   publish:
-    if: github.ref == 'refs/heads/main' || github.ref == 'refs/heads/maintain/ads-20261122'
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:

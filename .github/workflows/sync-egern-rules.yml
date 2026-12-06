@@ -2,6 +2,8 @@ name: Sync Egern rules from Mihomo
 
 on:
   workflow_dispatch:
+  schedule:
+    - cron: '23 3 * * 0'
   push:
     branches: [main]
     paths:
@@ -58,6 +60,8 @@ jobs:
               with p.open("r", encoding="utf-8") as f:
                   data = yaml.safe_load(f)
               assert isinstance(data, dict) and len(data) > 0, f"Invalid YAML: {p}"
+              if p.name in ("lan.yaml", "cn-general.yaml"):
+                  assert data.get("no_resolve") is True, f"Expected no_resolve: true in {p}"
 
           manifest = pathlib.Path("egern/BUILD-MANIFEST.json")
           if manifest.exists():

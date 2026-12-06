@@ -99,6 +99,7 @@ for name,tags in [('proxy-priority',['paypal','microsoft','ebay','linkedin','goo
   d['no_resolve'] = True
  if name=='lan':
   for s in ['127.0.0.0/8','10.0.0.0/8','172.16.0.0/12','192.168.0.0/16','169.254.0.0/16','100.64.0.0/10','224.0.0.0/4','255.255.255.255/32']:add(d,{'ip_cidr':{'match':s}})
+  d['no_resolve'] = True
  manifest['files'][name]=write(name,d)
 def hash_file(path):
  return hashlib.sha256(path.read_bytes()).hexdigest()

@@ -1,5 +1,5 @@
 {
-  "geosite_sha256": "7b0e762532b40de17fb6f897a7e8f56bf7d12ce945fd74adb6f1260f04a3664f",
+  "geosite_sha256": "c87c6b44d3a59cfdebc0e5c211b2b4cdb762a01bd09260ef6527763ef5012d11",
   "files": {
     "apple-direct": {
       "domain_suffix_set": 5,
@@ -34,12 +34,12 @@
       "domain_regex_set": 3
     },
     "foreign-general": {
-      "domain_suffix_set": 24195,
-      "domain_set": 783,
+      "domain_suffix_set": 24208,
+      "domain_set": 785,
       "domain_regex_set": 158
     },
     "cn-general": {
-      "domain_suffix_set": 6722,
+      "domain_suffix_set": 6800,
       "domain_set": 44,
       "domain_regex_set": 3,
       "asn_set": 24
@@ -72,8 +72,8 @@
     "ads.yaml": "7061422ed2cb311387c7203fb1f221c3e4b133184a0388e7713ece1c8ae5bd9a",
     "proxy-priority.yaml": "3d3f814b19c8d6d62265d6f4aa49d64a25b87e883c1274ec35cd9249b27bb472",
     "foreign-proxy.yaml": "9f52585f83cad649347b959a8eb9c0c6d8e49c8587ec61f84ebfb0949c2448bd",
-    "foreign-general.yaml": "4897ad4657b8b94f14ea6feb01123c7b5fd9315e4637887d85ff01f30232d962",
-    "cn-general.yaml": "544fd96acff97104ed1b21cd883bcce816d35cefd703db5bd79df83f33de256e",
-    "lan.yaml": "2b83e45c47fd31ccc41acc60891a2e4b7187ada719ca731a29a4678855517c31"
+    "foreign-general.yaml": "ce5da96824f7f5dd60fdfdd2296c22abcf3debe816b4f6a747fe85124f798e4a",
+    "cn-general.yaml": "7a089d951e6aff6a036d2e84b617adc1079dee141b661db5334c422e75f533af",
+    "lan.yaml": "cb569db68bfe06af70bf5cc2d89db68fd67f713863b56ada7c8efc5973cc1b02"
   }
 }

@@ -34,7 +34,7 @@
     "Generic ad-server rule evidence attributed to The EasyList authors (https://easylist.to/); GPL-3.0-or-later option selected under https://easylist.to/pages/licence.html. Existing HaGeZi and AdGuard notices remain unchanged.",
     "This reviewed China Ads-Union supplement uses primary EasyList China maintainer evidence credited to EasyList China contributors. AdGuard imports the same source; comparison is not independent. Keep exact host scope."
   ],
-  "build_script_sha256": "71a473d4c5e0618cd719022bdd3ef5206870659cf93ad510f665bd4f3651148e",
+  "build_script_sha256": "61af500b1756e5c922a60af1c77b8669e5dc6524cd8ea4bc694d7b6b9da050cf",
   "reproducibility": {
     "cached_inputs_verified": true,
     "rebuild_outputs_match": true,

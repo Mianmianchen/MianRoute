@@ -149,12 +149,14 @@ def compile_routes():
             data = source(name)
             for key in data:
                 if key not in KINDS and (name, key) not in {
-                    ("lan", "ip_cidr_set"), ("cn-general", "asn_set"), ("cn-general", "no_resolve")
+                    ("lan", "ip_cidr_set"), ("lan", "no_resolve"), ("cn-general", "asn_set"), ("cn-general", "no_resolve")
                 }:
                     raise ValueError(f"Unsupported field {name}/{key}")
             sites[name] = [(t, value) for k, t in KINDS.items() for value in data.get(k, ())]
             rule(name, policy, domain=[site_ref(name)])
             if "ip_cidr_set" in data:
+                if data.get("no_resolve") is not True:
+                    raise ValueError(f"Expected a no-resolve IP CIDR list for {name}")
                 cidrs[name] = [ipaddress.ip_network(n) for n in data["ip_cidr_set"]]
                 rule(name + " IP", policy, ip=[ip_ref(name)])
             if "asn_set" in data:
