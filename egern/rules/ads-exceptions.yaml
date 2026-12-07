@@ -119,7 +119,6 @@ domain_regex_set:
 - (?:^|\.)static\-v.*\.trbo\.com$
 - (?:^|\.)api\-v.*\.trbo\.com$
 - (?:^|\.)brm\-core\-.*\.brsrvr\.com$
-- (?:^|\.)email\..*\.skyeng\.ru$
 - (?:^|\.)click\.virt\.s.*\.exacttarget\.com$
 - (?:^|\.)mc\..*\.exacttarget\.com$
 - (?:^|\.)clk.*\.tradedoubler\.com$

@@ -82,7 +82,6 @@ payload:
 - DOMAIN-SUFFIX,app.appsflyer.com
 - DOMAIN-SUFFIX,omsc.kpn.com
 - DOMAIN-SUFFIX,logentries.com
-- DOMAIN-REGEX,(?:^|\.)email\..*\.skyeng\.ru$
 - DOMAIN-SUFFIX,hb.afl.rakuten.co.jp
 - DOMAIN-SUFFIX,proto2ad.durasite.net
 - DOMAIN-SUFFIX,tags.crwdcntrl.net
