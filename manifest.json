@@ -29,8 +29,8 @@
   },
   "merged_enterprise_ipv4_prefixes": 1297,
   "geoip_asset": {
-    "url": "https://github.com/XTLS/Xray-rules-dat/releases/download/20261207000619/geoip-full.dat.gz",
-    "digest": "sha256:4571038f82121ced33b67c008542ad7c44e16c3d957d75f5ee9103add1f7f492"
+    "url": "https://github.com/XTLS/Xray-rules-dat/releases/download/20261208060248/geoip-full.dat.gz",
+    "digest": "sha256:6eb0ddeaa158155b63bc6fb5f4b92509a383be4ed3e6480fd821552dd670f10f"
   },
   "public_rule_sha256": {
     "ads.yaml": "a2ebc4664ca1631d9377c2a3c9ea67d3d8d27ef95faf87fb5d491e75c5545dce",
