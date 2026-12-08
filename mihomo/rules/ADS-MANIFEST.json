@@ -1,28 +1,28 @@
 {
-  "snapshot_date_utc": "2026-12-07",
+  "snapshot_date_utc": "2026-12-08",
   "sources": [
     {
-      "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/4bcedd304c59c6da58bb20e610f654e09a41a170/wildcard/pro-onlydomains.txt",
-      "sha256": "778512b4f7310c3d6c8de9e17675f03a6633e832fc54c2c2d117089ccd06fdd7",
+      "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/f811267c79ce80b3f23f05ede12002c29c6099aa/wildcard/pro-onlydomains.txt",
+      "sha256": "830ed2b6118b4b28ce1e45841379c5f6fb603d22fcf08da9a4cc96c7e40d78db",
       "url_kind": "immutable_git_revision",
       "immutable_revision_verified": true,
       "snapshot_cache_name": "hagezi.txt",
-      "snapshot_size_bytes": 4359499,
-      "commit": "4bcedd304c59c6da58bb20e610f654e09a41a170"
+      "snapshot_size_bytes": 4443944,
+      "commit": "f811267c79ce80b3f23f05ede12002c29c6099aa"
     },
     {
-      "url": "https://raw.githubusercontent.com/AdguardTeam/AdGuardSDNSFilter/173e1686d6ab239b1347cbbe6de6e6ae99cc0d46/Filters/filter.txt",
-      "sha256": "697911eaa0001c2746ce74c1c4ac79d36c312b9b353c48801131084ca9534a91",
+      "url": "https://raw.githubusercontent.com/AdguardTeam/AdGuardSDNSFilter/fdabf40664110ccbaf582661f0a60620de0e5cd1/Filters/filter.txt",
+      "sha256": "9c68093992390c2dcff47de017ddbaf7fceefbe4ebc654b80bc3c8e67667a75a",
       "url_kind": "immutable_git_revision",
       "immutable_revision_verified": true,
       "snapshot_cache_name": "adguard.txt",
-      "snapshot_size_bytes": 4905930,
-      "commit": "173e1686d6ab239b1347cbbe6de6e6ae99cc0d46"
+      "snapshot_size_bytes": 4940654,
+      "commit": "fdabf40664110ccbaf582661f0a60620de0e5cd1"
     }
   ],
   "outputs": {
-    "ads.yaml": "0475218e33dc95db0a490aedbf7ee6de56b2461b5fac34907cef3b02f52804ea",
-    "ads-exceptions.yaml": "7475284ad8d7ed2641a6f94230748490fc4301bf42f0a12736a81efbeaf14aca"
+    "ads.yaml": "46af01bb0b23a11650692cadb28285057a2cebc83e6cb71c21833e8146db3143",
+    "ads-exceptions.yaml": "1ae134ebd8b84732d82eec697ddcd3dcbf9f718d5186e141c4d4a4709e713aa5"
   },
   "notes": [
     "No Loyalsoldier input used to generate rules; old list only compared.",
