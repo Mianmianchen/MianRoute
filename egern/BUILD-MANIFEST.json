@@ -15,13 +15,13 @@
       "domain_set": 9
     },
     "ads-exceptions": {
-      "domain_suffix_set": 87,
+      "domain_suffix_set": 88,
       "domain_set": 24,
       "domain_regex_set": 10
     },
     "ads": {
-      "domain_suffix_set": 331323,
-      "domain_set": 3510
+      "domain_suffix_set": 343056,
+      "domain_set": 3495
     },
     "proxy-priority": {
       "domain_suffix_set": 2105,
@@ -56,9 +56,9 @@
   "validation": "Static checks only, not Egern core/device validation",
   "apns_note": "Six TCP/port/IP conditions are defined in templates/egern.yaml; apple-proxy.yaml contains the domain rules.",
   "source_files": {
-    "ads.yaml": "46af01bb0b23a11650692cadb28285057a2cebc83e6cb71c21833e8146db3143",
+    "ads.yaml": "38ad936b70fe7817d43c63396f03796401a5c4d2408ce69a6e5268b085249aa7",
     "ads-custom.yaml": "f1f907268a90ec0df384cfe339f2643f6a1fb9f32000cc7ee47dea9ed2afd698",
-    "ads-exceptions.yaml": "1ae134ebd8b84732d82eec697ddcd3dcbf9f718d5186e141c4d4a4709e713aa5",
+    "ads-exceptions.yaml": "85f72e2b0631611322dbcd280b5d50232937682bc0807c2524b88af7d4851ce0",
     "apple-direct.yaml": "5d99b70658fdedb423af0d94bd5dc39404c218dad325a9a715837da30c5ae0a8",
     "apple-proxy.yaml": "399b8dfbe208a7fc2cd3a8111d4b618e1fa18382da77b36c23055237ab2f7b2b",
     "cn-services.yaml": "da746f42e829c4b649c2063e414b3de503779a0375132d7ccb8f1ebc4fe9c4c8",
@@ -68,8 +68,8 @@
     "apple-direct.yaml": "a960a2a46c38b6b6ff9de076efc5d347ec4ddaf98da4a8b5c9b93f8e2bc36a91",
     "apple-proxy.yaml": "c1e25b42328ded66eeed581e918f58634e72e9ceab0af49224b28c050ec1d100",
     "cn-services.yaml": "3edc17d2c4bdfabe5c7925f6deef90dbc0289cc4475aae2521c28cddf15a24be",
-    "ads-exceptions.yaml": "043987028f5945533dcde0321ab2664d0e26649cf765b76c9f556aabaa9b3466",
-    "ads.yaml": "a2ebc4664ca1631d9377c2a3c9ea67d3d8d27ef95faf87fb5d491e75c5545dce",
+    "ads-exceptions.yaml": "32466864ac684d51c49e7a5e6971c1f015131287dd7d24f1ad7b3a2a297698b0",
+    "ads.yaml": "002cf592c3b55d616f4ca80bec8b19bc58787b97e6a33d1ded8fec19170b9a91",
     "proxy-priority.yaml": "3d3f814b19c8d6d62265d6f4aa49d64a25b87e883c1274ec35cd9249b27bb472",
     "foreign-proxy.yaml": "9f52585f83cad649347b959a8eb9c0c6d8e49c8587ec61f84ebfb0949c2448bd",
     "foreign-general.yaml": "ce5da96824f7f5dd60fdfdd2296c22abcf3debe816b4f6a747fe85124f798e4a",

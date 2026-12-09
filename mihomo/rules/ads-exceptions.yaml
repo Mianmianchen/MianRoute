@@ -2,6 +2,7 @@
 payload:
 - DOMAIN-SUFFIX,api.ads.tvb.com
 - DOMAIN-SUFFIX,img.ads.tvb.com
+- DOMAIN-SUFFIX,tourism.visitorlando.com
 - DOMAIN-SUFFIX,analytics.cibc.com
 - DOMAIN-SUFFIX,unsubscribe.email.premierleague.com
 - DOMAIN-SUFFIX,data.email.premierleague.com
