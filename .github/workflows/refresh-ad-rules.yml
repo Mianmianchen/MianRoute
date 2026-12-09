@@ -37,10 +37,12 @@ jobs:
           gzip -dc "$RUNNER_TEMP/mihomo.gz" > "$RUNNER_TEMP/mihomo"
           chmod 755 "$RUNNER_TEMP/mihomo"
           python maintenance/verify_ads.py "$RUNNER_TEMP/mihomo"
+          python loon/build-rules.py
+          python loon/verify-rules.py
       - name: Publish the complete verified snapshot to the running branch
         run: |
           set -euo pipefail
-          git add -- maintenance/ad-sources.lock.json mihomo/rules/{ads.yaml,ads-exceptions.yaml,ADS-MANIFEST.json} egern/rules/{ads.yaml,ads-exceptions.yaml} egern/BUILD-MANIFEST.json
+          git add -- maintenance/ad-sources.lock.json mihomo/rules/{ads.yaml,ads-exceptions.yaml,ADS-MANIFEST.json} egern/rules/{ads.yaml,ads-exceptions.yaml} egern/BUILD-MANIFEST.json loon/rules/ loon/BUILD-MANIFEST.json
           if git diff --cached --quiet; then exit 0; fi
           git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Refresh verified advertising and privacy domain rules'
           git push origin "HEAD:refs/heads/$GITHUB_REF_NAME"

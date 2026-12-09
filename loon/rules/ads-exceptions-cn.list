@@ -1,0 +1,6 @@
+# MianRoute public advertising rules for Loon. Generated from egern/rules.
+DOMAIN-SUFFIX,sax.sina.com.cn
+DOMAIN-SUFFIX,log.mmstat.com
+DOMAIN,kwai.com
+DOMAIN,www.kwai.com
+DOMAIN,m1.ad.10010.com
