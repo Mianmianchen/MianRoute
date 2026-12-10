@@ -24,8 +24,8 @@
       "DOMAIN": 21
     },
     "ads": {
-      "DOMAIN-SUFFIX": 343287,
-      "DOMAIN": 3507
+      "DOMAIN-SUFFIX": 346613,
+      "DOMAIN": 3511
     },
     "lan": {
       "DOMAIN-SUFFIX": 118,
@@ -65,7 +65,7 @@
     }
   },
   "source_egern_sha256": {
-    "ads.yaml": "024fb9904f3bd209d02436dce026e8d169f621a56215d36b9301fce4b4781287",
+    "ads.yaml": "36da46bc081bc02917210a629c0c1251ceb56e4917132e3ead326b458b16b831",
     "ads-exceptions.yaml": "32466864ac684d51c49e7a5e6971c1f015131287dd7d24f1ad7b3a2a297698b0",
     "apple-direct.yaml": "a960a2a46c38b6b6ff9de076efc5d347ec4ddaf98da4a8b5c9b93f8e2bc36a91",
     "apple-proxy.yaml": "c1e25b42328ded66eeed581e918f58634e72e9ceab0af49224b28c050ec1d100",
@@ -79,7 +79,7 @@
   "output_sha256": {
     "ads-exceptions-cn.list": "1a1d396dae950545ad09335f4dd962fd2a73b150e4ef3f5324917b2a45619c2a",
     "ads-exceptions-proxy.list": "9538e67bfa99545a301b6de73a0770d5716ee1aa3a5a2cd34058f78b236f74be",
-    "ads.list": "32703b573632218379ca8f486812c13a32415d8ffff46713273f263d353ce992",
+    "ads.list": "40bcbbe95b787db5d35166d404f09180da132cbf3e6a2c76cc4cb42fcd5eac75",
     "lan.list": "b93704a02e7fcf37e68cda7d56d3526c60c58acb5a14b61206ac3bd998ac1637",
     "proxy-priority.list": "f726b1eb0d065671f0253ee5fbc117822afd10c5e269579f5f5b79c787808149",
     "cn-services.list": "c732482bbd34c9ba68cb99ab757f091a7352bb0d4c99c5f3ccd8071b2fae2e79",
