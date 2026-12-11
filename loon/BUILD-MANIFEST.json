@@ -2,7 +2,7 @@
   "format": "Loon native rule set (.list)",
   "target_version": "Loon 3.5+",
   "validation": "Static syntax and routing-order checks only, not Loon core/device validation",
-  "geosite_sha256": "f246d0439d06e72de62bb6b617d468cadf16811c3b1b55dfa3d4878a44e17e0c",
+  "geosite_sha256": "9a8f99b6e4691b52759f88c2cfac1329a8e0d8761ab8565889b4bb7c88fcaf58",
   "geosite_source": "https://github.com/XTLS/Xray-rules-dat/releases/latest/download/geosite.dat",
   "apns_note": "Six TCP/port/IP AND conditions are defined in templates/loon.conf [Rule] with no-resolve; apple-proxy.list contains the domain rules. Enable 'Include All Networks' and 'Include APNs' in Loon iOS settings.",
   "ads_exceptions_note": "Loon does not support AND/NOT over remote rule sets. Non-regex exceptions are split into ads-exceptions-cn.list and ads-exceptions-proxy.list ahead of ads.list.",
@@ -55,10 +55,10 @@
     },
     "foreign-general": {
       "DOMAIN-SUFFIX": 24209,
-      "DOMAIN": 785
+      "DOMAIN": 787
     },
     "cn-general": {
-      "DOMAIN-SUFFIX": 6800,
+      "DOMAIN-SUFFIX": 6805,
       "DOMAIN": 44,
       "IP-ASN": 24,
       "GEOIP": 1
@@ -69,9 +69,9 @@
     "ads-exceptions.yaml": "32466864ac684d51c49e7a5e6971c1f015131287dd7d24f1ad7b3a2a297698b0",
     "apple-direct.yaml": "a960a2a46c38b6b6ff9de076efc5d347ec4ddaf98da4a8b5c9b93f8e2bc36a91",
     "apple-proxy.yaml": "c1e25b42328ded66eeed581e918f58634e72e9ceab0af49224b28c050ec1d100",
-    "cn-general.yaml": "7a089d951e6aff6a036d2e84b617adc1079dee141b661db5334c422e75f533af",
+    "cn-general.yaml": "7b195af7585646b5694139b2ddeb0c71c5ab0059c6f0b44c400de5aebe6b70d6",
     "cn-services.yaml": "3edc17d2c4bdfabe5c7925f6deef90dbc0289cc4475aae2521c28cddf15a24be",
-    "foreign-general.yaml": "ce5da96824f7f5dd60fdfdd2296c22abcf3debe816b4f6a747fe85124f798e4a",
+    "foreign-general.yaml": "de406f994ceb5f64bf7618c43740762f68f933c1ccbb7ca5f09fd5cab8a4a280",
     "foreign-proxy.yaml": "9f52585f83cad649347b959a8eb9c0c6d8e49c8587ec61f84ebfb0949c2448bd",
     "lan.yaml": "cb569db68bfe06af70bf5cc2d89db68fd67f713863b56ada7c8efc5973cc1b02",
     "proxy-priority.yaml": "3d3f814b19c8d6d62265d6f4aa49d64a25b87e883c1274ec35cd9249b27bb472"
@@ -86,7 +86,7 @@
     "foreign-proxy.list": "7916e3401acef794d063de14dbb3e82f07f73028c1d70e994a40e5481ad5b838",
     "apple-direct.list": "99323f07b792aed8e8a856edfecdcd77eb42c608f2a003c31b72b568d6cc11f4",
     "apple-proxy.list": "43bed383b531150234a0e7a33e79df74084f017e8716e25e9d2b8f224cd5ecb2",
-    "foreign-general.list": "97b35e457c92dd73aa993ca3a1901f5ed359ecf1b5711a596954f18bcb923663",
-    "cn-general.list": "9feaa89b2c860146cd94269b7b5dc5b2807dc39675ee35c9e1626d6d4eac7b0b"
+    "foreign-general.list": "e05a1ed3f1df7a3d4f2561820ec4f1a740513984f5461949686649dfde833d27",
+    "cn-general.list": "9364f959d650113e0959f7bf7af27d3717196249e887b28793bb24401b5b9b0c"
   }
 }

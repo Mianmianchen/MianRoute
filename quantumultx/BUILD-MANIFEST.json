@@ -2,7 +2,7 @@
   "format": "Quantumult X native filter list (.list)",
   "target_version": "Quantumult X 1.9.0+",
   "validation": "Static syntax and routing-order checks only, not Quantumult X runtime/device validation",
-  "geosite_sha256": "f246d0439d06e72de62bb6b617d468cadf16811c3b1b55dfa3d4878a44e17e0c",
+  "geosite_sha256": "9a8f99b6e4691b52759f88c2cfac1329a8e0d8761ab8565889b4bb7c88fcaf58",
   "geosite_source": "https://github.com/XTLS/Xray-rules-dat/releases/latest/download/geosite.dat",
   "policy_name_note": "Quantumult X reserves direct, reject, and proxy as built-in policies. templates/quantumultx.conf names the primary proxy selector '代理节点' to avoid collision.",
   "apns_note": "Quantumult X has no PROTOCOL/DST-PORT/AND filter rules. apple-proxy.list includes push.apple.com and the 5 narrow APNs CIDRs (17.249.0.0/16, 17.252.0.0/16, 17.57.144.0/22, 17.188.128.0/18, 17.188.20.0/23), while intentionally omitting 17.0.0.0/8 because it cannot be restricted to TCP port 5223 (unmatched 17.0.0.0/8 connections still fall through to final '兜底', which defaults to '代理节点').",
@@ -71,11 +71,11 @@
     },
     "foreign-general": {
       "HOST-SUFFIX": 29096,
-      "HOST": 803,
+      "HOST": 805,
       "HOST-WILDCARD": 982
     },
     "cn-general": {
-      "HOST-SUFFIX": 6800,
+      "HOST-SUFFIX": 6805,
       "HOST": 44,
       "HOST-WILDCARD": 551,
       "IP-ASN": 24,
@@ -87,9 +87,9 @@
     "ads-exceptions.yaml": "32466864ac684d51c49e7a5e6971c1f015131287dd7d24f1ad7b3a2a297698b0",
     "apple-direct.yaml": "a960a2a46c38b6b6ff9de076efc5d347ec4ddaf98da4a8b5c9b93f8e2bc36a91",
     "apple-proxy.yaml": "c1e25b42328ded66eeed581e918f58634e72e9ceab0af49224b28c050ec1d100",
-    "cn-general.yaml": "7a089d951e6aff6a036d2e84b617adc1079dee141b661db5334c422e75f533af",
+    "cn-general.yaml": "7b195af7585646b5694139b2ddeb0c71c5ab0059c6f0b44c400de5aebe6b70d6",
     "cn-services.yaml": "3edc17d2c4bdfabe5c7925f6deef90dbc0289cc4475aae2521c28cddf15a24be",
-    "foreign-general.yaml": "ce5da96824f7f5dd60fdfdd2296c22abcf3debe816b4f6a747fe85124f798e4a",
+    "foreign-general.yaml": "de406f994ceb5f64bf7618c43740762f68f933c1ccbb7ca5f09fd5cab8a4a280",
     "foreign-proxy.yaml": "9f52585f83cad649347b959a8eb9c0c6d8e49c8587ec61f84ebfb0949c2448bd",
     "lan.yaml": "cb569db68bfe06af70bf5cc2d89db68fd67f713863b56ada7c8efc5973cc1b02",
     "proxy-priority.yaml": "3d3f814b19c8d6d62265d6f4aa49d64a25b87e883c1274ec35cd9249b27bb472"
@@ -105,7 +105,7 @@
     "foreign-proxy.list": "c93ec7c099de2afe8589742ac5db830094c3997c80867c23ed4c9b4e55432368",
     "apple-direct.list": "36258215977a777fadfffc716c7d0c081f25e5a28be510b31c53326476dec457",
     "apple-proxy.list": "bdd2460eaf6bfcab3560098502b9f7f72b3bbed4916f2824d03b99295b8c376f",
-    "foreign-general.list": "75b9764e28f91d2be731fe7a42c60ba55aeae30608de8d7aaf784b0c588d9268",
-    "cn-general.list": "d7abc00229d3adefb5915eeacc338574b0481223d5f79603c60609de18b75077"
+    "foreign-general.list": "366e4fc6f7589d0d40414034c9f3291c98c1efb976db6a8832dec52e3c1ee506",
+    "cn-general.list": "3143cc4c1470c4081ae75eb9bade85310bd238cbab6dff73a235cbfb731d9ab2"
   }
 }

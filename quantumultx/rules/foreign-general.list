@@ -15791,7 +15791,6 @@ HOST-SUFFIX,ntp.se,MianRoute
 HOST-SUFFIX,ntp.t.ring.gr.jp,MianRoute
 HOST-SUFFIX,ntp.tohoku.ac.jp,MianRoute
 HOST-SUFFIX,ntp.tut.ac.jp,MianRoute
-HOST-SUFFIX,ntp.ufe.cz,MianRoute
 HOST-SUFFIX,ntp0.ring.gr.jp,MianRoute
 HOST-SUFFIX,ntp1.jst.mfeed.ad.jp,MianRoute
 HOST-SUFFIX,ntp1.plala.or.jp,MianRoute
@@ -17835,6 +17834,8 @@ HOST-SUFFIX,qwant.de,MianRoute
 HOST-SUFFIX,qwant.fr,MianRoute
 HOST-SUFFIX,qwant.it,MianRoute
 HOST-SUFFIX,qwapi.com,MianRoute
+HOST-SUFFIX,qwen.ai,MianRoute
+HOST-SUFFIX,qwenlm.ai,MianRoute
 HOST-SUFFIX,qysg.cc,MianRoute
 HOST-SUFFIX,qysg7.buzz,MianRoute
 HOST-SUFFIX,qysg8.buzz,MianRoute
@@ -20663,7 +20664,6 @@ HOST-SUFFIX,tildacdn.net,MianRoute
 HOST-SUFFIX,tiltbrush.com,MianRoute
 HOST-SUFFIX,time-messenger.ru,MianRoute
 HOST-SUFFIX,time.gov,MianRoute
-HOST-SUFFIX,time.nrc.ca,MianRoute
 HOST-SUFFIX,timefxapp.com,MianRoute
 HOST-SUFFIX,timelinestoryteller.com,MianRoute
 HOST-SUFFIX,timerbank.ru,MianRoute
@@ -24676,10 +24676,10 @@ HOST,mzstorekit.itunes.apple.com,MianRoute
 HOST,nbbb1bb7.pmhcjk.com,MianRoute
 HOST,new-adv.ozon.ru,MianRoute
 HOST,np-edge.itunes.apple.com,MianRoute
-HOST,ntp-c.colorado.edu,MianRoute
 HOST,ntp.aliyun.com,MianRoute
 HOST,ntp.tencent.com,MianRoute
 HOST,ntp.time.nl,MianRoute
+HOST,ntp.ufe.cz,MianRoute
 HOST,ntp0.ntp-servers.net,MianRoute
 HOST,ntp1.aliyun.com,MianRoute
 HOST,ntp1.ntp-servers.net,MianRoute
@@ -24895,6 +24895,7 @@ HOST,stats.rustore.ru,MianRoute
 HOST,stats.telega.info,MianRoute
 HOST,stats.vk-portal.net,MianRoute
 HOST,status.alibabacloud.com,MianRoute
+HOST,stdtime.gov.hk,MianRoute
 HOST,stocks-sparkline-lb.apple.com.akadns.net,MianRoute
 HOST,stocks-sparkline.apple.com,MianRoute
 HOST,store.apple.com.edgekey.net.globalredir.akadns.net,MianRoute
@@ -24929,6 +24930,11 @@ HOST,t.mail.ru,MianRoute
 HOST,tac.googleapis.com,MianRoute
 HOST,target.vk.com,MianRoute
 HOST,tf-feedback.itunes.apple.com,MianRoute
+HOST,time.chu.nrc.ca,MianRoute
+HOST,time.hko.hk,MianRoute
+HOST,time.nrc.ca,MianRoute
+HOST,time.smg.gov.mo,MianRoute
+HOST,time.ufe.cz,MianRoute
 HOST,time.xtracloud.net,MianRoute
 HOST,tj-pod1-smp-device.apple.com,MianRoute
 HOST,tj-pod2-smp-device.apple.com,MianRoute
@@ -24943,10 +24949,6 @@ HOST,updates-http.cdn-apple.com.akadns.net,MianRoute
 HOST,updates-http.cdn-apple.com,MianRoute
 HOST,updates.cdn-apple.com,MianRoute
 HOST,upp.itunes.apple.com,MianRoute
-HOST,ut1-time.colorado.edu,MianRoute
-HOST,utcnist.colorado.edu,MianRoute
-HOST,utcnist2.colorado.edu,MianRoute
-HOST,utcnist3.colorado.edu,MianRoute
 HOST,valid.apple.com,MianRoute
 HOST,valid.origin-apple.com.akadns.net,MianRoute
 HOST,visor.sberbank.ru,MianRoute

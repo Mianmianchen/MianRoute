@@ -434,6 +434,8 @@ HOST-SUFFIX,activity05.com,MianRoute
 HOST-SUFFIX,activitybyte.com,MianRoute
 HOST-SUFFIX,acwifi.net,MianRoute
 HOST-SUFFIX,acwing.com,MianRoute
+HOST-SUFFIX,ad-cdn.qingting.fm,MianRoute
+HOST-SUFFIX,ad-cdn.qtfm.cn,MianRoute
 HOST-SUFFIX,ad.api.3g.youku.com,MianRoute
 HOST-SUFFIX,ad.api.mobile.youku.com,MianRoute
 HOST-SUFFIX,ad.api.moji.com,MianRoute
@@ -443,7 +445,9 @@ HOST-SUFFIX,ad.intl.xiaomi.com,MianRoute
 HOST-SUFFIX,ad.m.iqiyi.com,MianRoute
 HOST-SUFFIX,ad.mi.com,MianRoute
 HOST-SUFFIX,ad.mobile.youku.com,MianRoute
+HOST-SUFFIX,ad.qingting.fm,MianRoute
 HOST-SUFFIX,ad.qq.com,MianRoute
+HOST-SUFFIX,ad.qtfm.cn,MianRoute
 HOST-SUFFIX,ad.qun.qq.com,MianRoute
 HOST-SUFFIX,ad.sina.com.cn,MianRoute
 HOST-SUFFIX,ad.tencentmusic.com,MianRoute
@@ -475,6 +479,8 @@ HOST-SUFFIX,adhuanxiao.com,MianRoute
 HOST-SUFFIX,adimg.mobile.sina.cn,MianRoute
 HOST-SUFFIX,adimg.uve.weibo.com,MianRoute
 HOST-SUFFIX,adkwai.com,MianRoute
+HOST-SUFFIX,adlaunch.qingting.fm,MianRoute
+HOST-SUFFIX,adlaunch.qtfm.cn,MianRoute
 HOST-SUFFIX,admin5.com,MianRoute
 HOST-SUFFIX,admincdn.com,MianRoute
 HOST-SUFFIX,admob.xiaomi.com,MianRoute
@@ -4732,6 +4738,7 @@ HOST-SUFFIX,qingsongchou.com,MianRoute
 HOST-SUFFIX,qingstor.com,MianRoute
 HOST-SUFFIX,qingting.fm,MianRoute
 HOST-SUFFIX,qingtingai.net,MianRoute
+HOST-SUFFIX,qingtingfm.com,MianRoute
 HOST-SUFFIX,qingtingtrip.com,MianRoute
 HOST-SUFFIX,qingzhouip.com,MianRoute
 HOST-SUFFIX,qiniu.com,MianRoute
@@ -4802,8 +4809,6 @@ HOST-SUFFIX,qwdjapp.com,MianRoute
 HOST-SUFFIX,qweather.com,MianRoute
 HOST-SUFFIX,qweather.net,MianRoute
 HOST-SUFFIX,qweatherapi.com,MianRoute
-HOST-SUFFIX,qwen.ai,MianRoute
-HOST-SUFFIX,qwenlm.ai,MianRoute
 HOST-SUFFIX,qy.net,MianRoute
 HOST-SUFFIX,qyer.com,MianRoute
 HOST-SUFFIX,qyerstatic.com,MianRoute
