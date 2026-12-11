@@ -1,10 +1,10 @@
 {
-  "asn_revision": "10e2c3c4535367e724275d7aeb660bb6decfa848",
+  "asn_revision": "8fad88a8146e16371c38578d400701a99b393381",
   "asn_source": "https://github.com/ipverse/as-ip-blocks",
   "announced_ipv4_prefix_counts": {
     "24429": 255,
     "37963": 102,
-    "45102": 196,
+    "45102": 195,
     "134963": 90,
     "203513": 1,
     "45090": 78,
@@ -27,10 +27,10 @@
     "139799": 1,
     "133865": 12
   },
-  "merged_enterprise_ipv4_prefixes": 1299,
+  "merged_enterprise_ipv4_prefixes": 1298,
   "geoip_asset": {
-    "url": "https://github.com/XTLS/Xray-rules-dat/releases/download/20261210072854/geoip-full.dat.gz",
-    "digest": "sha256:083e99ddc68bec4c12c384cb14b5dd93f3b20d230ac6675881221580671b0924"
+    "url": "https://github.com/XTLS/Xray-rules-dat/releases/download/20261211090203/geoip-full.dat.gz",
+    "digest": "sha256:07fec98be4ec15c6091bed17bff58abb8326086b577b22eb5d38d3cea05f2a0f"
   },
   "public_rule_sha256": {
     "ads.yaml": "36da46bc081bc02917210a629c0c1251ceb56e4917132e3ead326b458b16b831",
@@ -41,12 +41,12 @@
     "foreign-proxy.yaml": "9f52585f83cad649347b959a8eb9c0c6d8e49c8587ec61f84ebfb0949c2448bd",
     "apple-direct.yaml": "a960a2a46c38b6b6ff9de076efc5d347ec4ddaf98da4a8b5c9b93f8e2bc36a91",
     "apple-proxy.yaml": "c1e25b42328ded66eeed581e918f58634e72e9ceab0af49224b28c050ec1d100",
-    "foreign-general.yaml": "ce5da96824f7f5dd60fdfdd2296c22abcf3debe816b4f6a747fe85124f798e4a",
-    "cn-general.yaml": "7a089d951e6aff6a036d2e84b617adc1079dee141b661db5334c422e75f533af"
+    "foreign-general.yaml": "de406f994ceb5f64bf7618c43740762f68f933c1ccbb7ca5f09fd5cab8a4a280",
+    "cn-general.yaml": "7b195af7585646b5694139b2ddeb0c71c5ab0059c6f0b44c400de5aebe6b70d6"
   },
   "output_sha256": {
-    "mianroute-site.dat": "d4eed1ba53dc0988278c10f9f4e4bf408452f90b807fe2b1ac9ac31ce5e47623",
-    "mianroute-ip.dat": "bc89cf7e6bb8cde987291a65245b52cc628107f77a62bc011e9362d3e0b58ab3",
+    "mianroute-site.dat": "b4e8c4d7892bb75dba212df4cc4332ec0b5d745e65a34b320c32e9cffe7543a6",
+    "mianroute-ip.dat": "b5263bb41ed2628071eddadea8dd5c8465e5c42fbba1fb318b1a2574d420bbbd",
     "routing.json": "a1cc20d753c2d10662b2fe49491b30d2a0a158c242fd3595bd39f2f6594339f3"
   }
 }
