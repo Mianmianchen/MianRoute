@@ -16,6 +16,9 @@ on:
       - 'loon/build-rules.py'
       - 'loon/verify-rules.py'
       - 'templates/loon.conf'
+      - 'quantumultx/build-rules.py'
+      - 'quantumultx/verify-rules.py'
+      - 'templates/quantumultx.conf'
       - '.github/workflows/sync-egern-rules.yml'
 
 permissions:
@@ -72,19 +75,21 @@ jobs:
           print("Validation passed.")
           PY
 
-      - name: Rebuild Loon rules from Egern outputs
+      - name: Rebuild Loon and Quantumult X rules from Egern outputs
         run: |
           python3 loon/build-rules.py
           python3 loon/verify-rules.py
+          python3 quantumultx/build-rules.py
+          python3 quantumultx/verify-rules.py
 
       - name: Commit and push if changed
         run: |
-          if git diff --quiet -- egern/ loon/; then
-            echo "No Egern or Loon rule changes to commit."
+          if git diff --quiet -- egern/ loon/ quantumultx/; then
+            echo "No Egern, Loon, or Quantumult X rule changes to commit."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add egern/rules/ egern/BUILD-MANIFEST.json loon/rules/ loon/BUILD-MANIFEST.json
-          git commit -m "Sync Egern and Loon rules from Mihomo sources"
+          git add egern/rules/ egern/BUILD-MANIFEST.json loon/rules/ loon/BUILD-MANIFEST.json quantumultx/rules/ quantumultx/BUILD-MANIFEST.json
+          git commit -m "Sync Egern, Loon, and Quantumult X rules from Mihomo sources"
           git push origin HEAD:main

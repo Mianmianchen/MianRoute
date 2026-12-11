@@ -1,0 +1,6 @@
+# MianRoute public advertising rules for Quantumult X. Generated from egern/rules.
+HOST-SUFFIX,sax.sina.com.cn,MianRoute
+HOST-SUFFIX,log.mmstat.com,MianRoute
+HOST,kwai.com,MianRoute
+HOST,www.kwai.com,MianRoute
+HOST,m1.ad.10010.com,MianRoute

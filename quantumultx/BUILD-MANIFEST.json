@@ -1,0 +1,111 @@
+{
+  "format": "Quantumult X native filter list (.list)",
+  "target_version": "Quantumult X 1.9.0+",
+  "validation": "Static syntax and routing-order checks only, not Quantumult X runtime/device validation",
+  "geosite_sha256": "f246d0439d06e72de62bb6b617d468cadf16811c3b1b55dfa3d4878a44e17e0c",
+  "geosite_source": "https://github.com/XTLS/Xray-rules-dat/releases/latest/download/geosite.dat",
+  "policy_name_note": "Quantumult X reserves direct, reject, and proxy as built-in policies. templates/quantumultx.conf names the primary proxy selector '代理节点' to avoid collision.",
+  "apns_note": "Quantumult X has no PROTOCOL/DST-PORT/AND filter rules. apple-proxy.list includes push.apple.com and the 5 narrow APNs CIDRs (17.249.0.0/16, 17.252.0.0/16, 17.57.144.0/22, 17.188.128.0/18, 17.188.20.0/23), while intentionally omitting 17.0.0.0/8 because it cannot be restricted to TCP port 5223 (unmatched 17.0.0.0/8 connections still fall through to final '兜底', which defaults to '代理节点').",
+  "no_resolve_note": "Quantumult X does not document or support a no-resolve modifier on IP-CIDR / IP6-CIDR / IP-ASN filters. Domain rules (HOST*) are evaluated before DNS resolution; unlisted domains that miss all HOST* rules and resolve to one of the 24 CN enterprise ASNs in cn-general.list will match IP-ASN (including overseas cloud IPs under those ASNs).",
+  "ads_exceptions_note": "Quantumult X does not support AND/NOT over remote rule sets. Exceptions (including all 10 glob-equivalent regexes converted to HOST-WILDCARD) are split by resolved policy group into ads-exceptions-cn.list (中国大陆), ads-exceptions-priority.list (代理节点), and ads-exceptions-proxy.list (国外网站) ahead of ads.list.",
+  "exact_converted_regex_counts": {
+    "ads-exceptions": 10,
+    "foreign-proxy": 1,
+    "foreign-general": 131,
+    "cn-general": 3
+  },
+  "targeted_wildcard_regex_counts": {
+    "foreign-proxy": 2,
+    "foreign-general": 2
+  },
+  "skipped_domain_regex_counts": {
+    "lan": 1,
+    "proxy-priority": 2,
+    "foreign-general": 25
+  },
+  "files": {
+    "ads-exceptions-cn": {
+      "HOST-SUFFIX": 2,
+      "HOST": 3
+    },
+    "ads-exceptions-priority": {
+      "HOST-SUFFIX": 1,
+      "HOST": 1
+    },
+    "ads-exceptions-proxy": {
+      "HOST-SUFFIX": 85,
+      "HOST": 20,
+      "HOST-WILDCARD": 20
+    },
+    "ads": {
+      "HOST-SUFFIX": 346613,
+      "HOST": 3511
+    },
+    "lan": {
+      "HOST-SUFFIX": 118,
+      "HOST": 14,
+      "IP-CIDR": 8
+    },
+    "proxy-priority": {
+      "HOST-SUFFIX": 2105,
+      "HOST": 203
+    },
+    "cn-services": {
+      "HOST-SUFFIX": 678,
+      "HOST": 9
+    },
+    "foreign-proxy": {
+      "HOST-SUFFIX": 364,
+      "HOST": 60,
+      "HOST-WILDCARD": 20
+    },
+    "apple-direct": {
+      "HOST-SUFFIX": 5,
+      "HOST": 26
+    },
+    "apple-proxy": {
+      "HOST-SUFFIX": 25,
+      "HOST": 7,
+      "HOST-KEYWORD": 1,
+      "IP-CIDR": 5
+    },
+    "foreign-general": {
+      "HOST-SUFFIX": 29096,
+      "HOST": 803,
+      "HOST-WILDCARD": 982
+    },
+    "cn-general": {
+      "HOST-SUFFIX": 6800,
+      "HOST": 44,
+      "HOST-WILDCARD": 551,
+      "IP-ASN": 24,
+      "GEOIP": 1
+    }
+  },
+  "source_egern_sha256": {
+    "ads.yaml": "36da46bc081bc02917210a629c0c1251ceb56e4917132e3ead326b458b16b831",
+    "ads-exceptions.yaml": "32466864ac684d51c49e7a5e6971c1f015131287dd7d24f1ad7b3a2a297698b0",
+    "apple-direct.yaml": "a960a2a46c38b6b6ff9de076efc5d347ec4ddaf98da4a8b5c9b93f8e2bc36a91",
+    "apple-proxy.yaml": "c1e25b42328ded66eeed581e918f58634e72e9ceab0af49224b28c050ec1d100",
+    "cn-general.yaml": "7a089d951e6aff6a036d2e84b617adc1079dee141b661db5334c422e75f533af",
+    "cn-services.yaml": "3edc17d2c4bdfabe5c7925f6deef90dbc0289cc4475aae2521c28cddf15a24be",
+    "foreign-general.yaml": "ce5da96824f7f5dd60fdfdd2296c22abcf3debe816b4f6a747fe85124f798e4a",
+    "foreign-proxy.yaml": "9f52585f83cad649347b959a8eb9c0c6d8e49c8587ec61f84ebfb0949c2448bd",
+    "lan.yaml": "cb569db68bfe06af70bf5cc2d89db68fd67f713863b56ada7c8efc5973cc1b02",
+    "proxy-priority.yaml": "3d3f814b19c8d6d62265d6f4aa49d64a25b87e883c1274ec35cd9249b27bb472"
+  },
+  "output_sha256": {
+    "ads-exceptions-cn.list": "ba5e91a549fed1b56b9277a1f6e75ae83e2b4fb8108ca2a63c6d23f93553a666",
+    "ads-exceptions-priority.list": "d9b2511f098ae8ed65c6355a992a110ea2e34e4acd44c22e250e20e35f4b2cd0",
+    "ads-exceptions-proxy.list": "7ccb9e7c4fb1e3634eb4adff4190808937c2cdf909013f953272591863aed71f",
+    "ads.list": "a801a0a38eb4ee845ca2ac21f136bbf3f2181133a8b4cbe837708311c0f3e642",
+    "lan.list": "8bb554e76be229f06a0bcb979b2e4a5dc1e0d3c3a7333d8a4a2d41cc3527cd65",
+    "proxy-priority.list": "0310ffdc392501ddc93901aaebcd24214d4c1bc88a7acd7c27aeb5b4538a1c7a",
+    "cn-services.list": "5c98b4abae79488f64942884e057f863f8ea2fa9e5c2d0b2b2c1e9fb54ffc4c5",
+    "foreign-proxy.list": "c93ec7c099de2afe8589742ac5db830094c3997c80867c23ed4c9b4e55432368",
+    "apple-direct.list": "36258215977a777fadfffc716c7d0c081f25e5a28be510b31c53326476dec457",
+    "apple-proxy.list": "bdd2460eaf6bfcab3560098502b9f7f72b3bbed4916f2824d03b99295b8c376f",
+    "foreign-general.list": "75b9764e28f91d2be731fe7a42c60ba55aeae30608de8d7aaf784b0c588d9268",
+    "cn-general.list": "d7abc00229d3adefb5915eeacc338574b0481223d5f79603c60609de18b75077"
+  }
+}

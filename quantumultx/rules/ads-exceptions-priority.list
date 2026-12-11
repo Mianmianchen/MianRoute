@@ -1,0 +1,3 @@
+# MianRoute public advertising rules for Quantumult X. Generated from egern/rules.
+HOST-SUFFIX,5471782.fls.doubleclick.net,MianRoute
+HOST,www3.doubleclick.net,MianRoute
