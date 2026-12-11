@@ -392,8 +392,14 @@ def main() -> None:
         got = simulate_domain(host, compiled, final_policy)
         assert got == want, f"Route mismatch for {host}: got {got!r}, want {want!r}"
 
+    total_wildcards = sum(len(idx["wildcards"]) for _, idx, _ in compiled)
+    assert total_wildcards < 100, (
+        f"Total HOST-WILDCARD rules ({total_wildcards}) must stay below 100 to avoid Quantumult X matching slowdown"
+    )
+
     print(
         f"Quantumult X validation passed: {len(remote_rules)} remote filter lists, "
+        f"{total_wildcards} total HOST-WILDCARD rules (<100), "
         f"{len(BLOCK_HOSTS)} ad hosts blocked, {len(NORMAL_HOSTS)} normal hosts preserved, "
         f"{len(expected)} key routing assertions passed."
     )

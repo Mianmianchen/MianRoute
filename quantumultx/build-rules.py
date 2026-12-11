@@ -294,7 +294,11 @@ def regex_to_qx_rules(pattern: str, max_expand: int = MAX_REGEX_EXPANSION) -> tu
             return None, "skipped"
         has_glob = "*" in item or "?" in item
         if mode == "subonly":
-            rules.append(("HOST-WILDCARD", f"?*.{item}"))
+            if has_glob:
+                rules.append(("HOST-WILDCARD", f"?*.{item}"))
+            else:
+                # Prefer O(1) HOST-SUFFIX over O(N) HOST-WILDCARD (e.g. Route53 awsdns-* zones).
+                rules.append(("HOST-SUFFIX", item))
         elif mode == "suffix":
             if has_glob:
                 rules.append(("HOST-WILDCARD", item))
@@ -322,12 +326,23 @@ def format_qx_rules(name: str, data: dict) -> tuple[list[str], dict, int, int, i
     lines: list[str] = []
     counts: dict[str, int] = {}
     seen: set[str] = set()
+    suffix_set: set[str] = set()
+
+    def covered_by_suffix(domain: str) -> bool:
+        return bool(domain) and any(p in suffix_set for p in parents(domain.lower()))
 
     def emit(rule_type: str, value: str) -> None:
+        if rule_type == "HOST-WILDCARD":
+            # Drop redundant HOST-WILDCARD already covered by an O(1) HOST-SUFFIX in the same file.
+            static_tail = extract_static_suffix(value)
+            if covered_by_suffix(static_tail):
+                return
         entry = f"{rule_type},{value},{PLACEHOLDER_POLICY}"
         if entry in seen:
             return
         seen.add(entry)
+        if rule_type == "HOST-SUFFIX":
+            suffix_set.add(value.lower())
         lines.append(entry)
         counts[rule_type] = counts.get(rule_type, 0) + 1
 

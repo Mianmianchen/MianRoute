@@ -70,14 +70,14 @@
       "IP-CIDR": 5
     },
     "foreign-general": {
-      "HOST-SUFFIX": 29096,
+      "HOST-SUFFIX": 30046,
       "HOST": 805,
-      "HOST-WILDCARD": 982
+      "HOST-WILDCARD": 24
     },
     "cn-general": {
-      "HOST-SUFFIX": 6805,
+      "HOST-SUFFIX": 7355,
       "HOST": 44,
-      "HOST-WILDCARD": 551,
+      "HOST-WILDCARD": 1,
       "IP-ASN": 24,
       "GEOIP": 1
     }
@@ -105,7 +105,7 @@
     "foreign-proxy.list": "c93ec7c099de2afe8589742ac5db830094c3997c80867c23ed4c9b4e55432368",
     "apple-direct.list": "36258215977a777fadfffc716c7d0c081f25e5a28be510b31c53326476dec457",
     "apple-proxy.list": "bdd2460eaf6bfcab3560098502b9f7f72b3bbed4916f2824d03b99295b8c376f",
-    "foreign-general.list": "366e4fc6f7589d0d40414034c9f3291c98c1efb976db6a8832dec52e3c1ee506",
-    "cn-general.list": "3143cc4c1470c4081ae75eb9bade85310bd238cbab6dff73a235cbfb731d9ab2"
+    "foreign-general.list": "b4802e5f3e0cb6f93613cdc77bfee5bcf23167f9cd8f8ae426c2252fae53c773",
+    "cn-general.list": "32d1269b5d5f74900cb6896f275c78507a3745807412ff583ba145ad6b648ca3"
   }
 }
