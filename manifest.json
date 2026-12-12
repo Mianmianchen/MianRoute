@@ -1,5 +1,5 @@
 {
-  "asn_revision": "8fad88a8146e16371c38578d400701a99b393381",
+  "asn_revision": "936388930a08b8f38ce142aab4466a9ca00e26ec",
   "asn_source": "https://github.com/ipverse/as-ip-blocks",
   "announced_ipv4_prefix_counts": {
     "24429": 255,
@@ -11,7 +11,7 @@
     "132203": 174,
     "133478": 2,
     "137876": 1,
-    "139341": 335,
+    "139341": 337,
     "131486": 4,
     "137753": 5,
     "137787": 1,
@@ -27,13 +27,13 @@
     "139799": 1,
     "133865": 12
   },
-  "merged_enterprise_ipv4_prefixes": 1298,
+  "merged_enterprise_ipv4_prefixes": 1300,
   "geoip_asset": {
-    "url": "https://github.com/XTLS/Xray-rules-dat/releases/download/20261211090203/geoip-full.dat.gz",
-    "digest": "sha256:07fec98be4ec15c6091bed17bff58abb8326086b577b22eb5d38d3cea05f2a0f"
+    "url": "https://github.com/XTLS/Xray-rules-dat/releases/download/20261212092248/geoip-full.dat.gz",
+    "digest": "sha256:b8e44c084f54a66066fc9c390877624c6d6826d5ba204fd5b15b1264fa628f61"
   },
   "public_rule_sha256": {
-    "ads.yaml": "f3e1821cea47aa7a56825f4a55cb2ffc2be5ee90c7f882816eedc3ca661a07b5",
+    "ads.yaml": "47d56e2283b4b5ba850559b05601c243e424c83857ab6326a6d223e225024515",
     "ads-exceptions.yaml": "32466864ac684d51c49e7a5e6971c1f015131287dd7d24f1ad7b3a2a297698b0",
     "lan.yaml": "cb569db68bfe06af70bf5cc2d89db68fd67f713863b56ada7c8efc5973cc1b02",
     "proxy-priority.yaml": "3d3f814b19c8d6d62265d6f4aa49d64a25b87e883c1274ec35cd9249b27bb472",
@@ -45,8 +45,8 @@
     "cn-general.yaml": "7b195af7585646b5694139b2ddeb0c71c5ab0059c6f0b44c400de5aebe6b70d6"
   },
   "output_sha256": {
-    "mianroute-site.dat": "2bfc40fb4a19183446e2434a422393219fa5138b964a128277023a25b286883e",
-    "mianroute-ip.dat": "b5263bb41ed2628071eddadea8dd5c8465e5c42fbba1fb318b1a2574d420bbbd",
+    "mianroute-site.dat": "f8f88b51a11128f7c9ab711fdddea2a9dffe3b385a7b7bd84f52e2202515edfb",
+    "mianroute-ip.dat": "7092487d5fb4906a1ff96bd0f6bad965574604f0ef6a33a23f1f45d0749eda11",
     "routing.json": "a1cc20d753c2d10662b2fe49491b30d2a0a158c242fd3595bd39f2f6594339f3"
   }
 }
