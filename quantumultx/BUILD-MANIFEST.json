@@ -8,11 +8,16 @@
   "apns_note": "Quantumult X has no PROTOCOL/DST-PORT/AND filter rules. apple-proxy.list includes push.apple.com and the 5 narrow APNs CIDRs (17.249.0.0/16, 17.252.0.0/16, 17.57.144.0/22, 17.188.128.0/18, 17.188.20.0/23), while intentionally omitting 17.0.0.0/8 because it cannot be restricted to TCP port 5223 (unmatched 17.0.0.0/8 connections still fall through to final '兜底', which defaults to '代理节点').",
   "no_resolve_note": "Quantumult X does not document or support a no-resolve modifier on IP-CIDR / IP6-CIDR / IP-ASN filters. Domain rules (HOST*) are evaluated before DNS resolution; unlisted domains that miss all HOST* rules and resolve to one of the 24 CN enterprise ASNs in cn-general.list will match IP-ASN (including overseas cloud IPs under those ASNs).",
   "ads_exceptions_note": "Quantumult X does not support AND/NOT over remote rule sets. Exceptions (including all 10 glob-equivalent regexes converted to HOST-WILDCARD) are split by resolved policy group into ads-exceptions-cn.list (中国大陆), ads-exceptions-priority.list (代理节点), and ads-exceptions-proxy.list (国外网站) ahead of ads.list.",
+  "widened_suffix_note": "Three explicitly allowlisted Amazon Route 53 nameserver regexes (.+\\.awsdns-*, 950 unique zones across foreign-general and cn-general) are intentionally converted to O(1) HOST-SUFFIX instead of O(N) HOST-WILDCARD (?*.) to keep total HOST-WILDCARD rules below 100. This also matches their unused apex domains; all other subdomain-only (.+\\.) regexes preserve strict HOST-WILDCARD (?*.) semantics.",
   "exact_converted_regex_counts": {
     "ads-exceptions": 10,
     "foreign-proxy": 1,
-    "foreign-general": 131,
-    "cn-general": 3
+    "foreign-general": 128,
+    "cn-general": 1
+  },
+  "widened_suffix_regex_counts": {
+    "foreign-general": 3,
+    "cn-general": 2
   },
   "targeted_wildcard_regex_counts": {
     "foreign-proxy": 2,

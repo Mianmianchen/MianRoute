@@ -1,14 +1,17 @@
 #!/usr/bin/env python3
 """Static validator and Quantumult X routing-order simulator for MianRoute QX outputs."""
 import hashlib
+import importlib.util
 import ipaddress
 import json
 import pathlib
 import re
+import sys
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 CONF = ROOT / "templates" / "quantumultx.conf"
 QX_DIR = ROOT / "quantumultx"
+BUILDER = QX_DIR / "build-rules.py"
 RULES_DIR = QX_DIR / "rules"
 MANIFEST = QX_DIR / "BUILD-MANIFEST.json"
 
@@ -328,8 +331,52 @@ def simulate_domain(host: str, compiled_remotes: list[tuple[str, dict, str]], fi
     return final_policy
 
 
+def verify_subonly_allowlist() -> None:
+    """Ensure only explicitly allowlisted Route 53 subonly regexes widen to HOST-SUFFIX."""
+    prev_bytecode = sys.dont_write_bytecode
+    sys.dont_write_bytecode = True
+    try:
+        spec = importlib.util.spec_from_file_location("qx_build_rules", BUILDER)
+        assert spec and spec.loader
+        mod = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(mod)
+    finally:
+        sys.dont_write_bytecode = prev_bytecode
+
+    # Non-allowlisted subonly regexes MUST stay strict HOST-WILDCARD (?*.) and mode 'exact'.
+    for pattern, expected_rules in (
+        (r".+\.subonly-guard\.example\.com$", [("HOST-WILDCARD", "?*.subonly-guard.example.com")]),
+        (
+            r".+\.subonly-guard-[0-1]\.cn$",
+            [
+                ("HOST-WILDCARD", "?*.subonly-guard-0.cn"),
+                ("HOST-WILDCARD", "?*.subonly-guard-1.cn"),
+            ],
+        ),
+    ):
+        rules, mode = mod.regex_to_qx_rules(pattern)
+        assert mode == "exact", f"Non-allowlisted subonly regex {pattern!r} got unexpected mode {mode!r}"
+        assert rules == expected_rules, f"Non-allowlisted subonly regex {pattern!r} emitted {rules!r}"
+
+    # Allowlisted Route 53 regexes MUST report mode 'widened_suffix' (never 'exact') and emit HOST-SUFFIX.
+    for pattern in mod.WIDENED_SUBONLY_TO_SUFFIX_REGEXES:
+        rules, mode = mod.regex_to_qx_rules(pattern)
+        assert mode == "widened_suffix", f"Allowlisted regex {pattern!r} expected 'widened_suffix', got {mode!r}"
+        assert rules and all(kind == "HOST-SUFFIX" for kind, _ in rules), (
+            f"Allowlisted regex {pattern!r} expected HOST-SUFFIX rules"
+        )
+
+    manifest = json.loads(MANIFEST.read_text(encoding="utf-8"))
+    assert manifest.get("widened_suffix_note"), "Missing widened_suffix_note in BUILD-MANIFEST.json"
+    assert manifest.get("widened_suffix_regex_counts") == {
+        "foreign-general": 3,
+        "cn-general": 2,
+    }, f"Unexpected widened_suffix_regex_counts: {manifest.get('widened_suffix_regex_counts')!r}"
+
+
 def main() -> None:
     remote_rules, local_rules = validate_conf_and_manifest()
+    verify_subonly_allowlist()
     final_policy = local_rules[-1].split(",", 1)[1].strip()
     compiled = [(fn, load_list_index(RULES_DIR / fn), policy) for fn, policy in remote_rules]
 
@@ -372,10 +419,20 @@ def main() -> None:
         "apple.cn": "Apple代理",
         "chatgpt.com": "国外网站",
         "www.taobao.com": "中国大陆",
-        # Recovered AWS China Route53 regexes (present in both foreign-general and cn-general;
+        # Explicitly allowlisted AWS Route 53 regexes (present in both foreign-general and cn-general;
         # foreign-general precedes cn-general identically to Egern/Nikki):
         "ns-101.awsdns-cn-05.com": "国外网站",
+        "a.b.awsdns-cn-00.com": "国外网站",
         "ns-102.awsdns-cn-3a.cn": "国外网站",
+        "ns-103.awsdns-99.co.uk": "国外网站",
+        # Intentionally widened Route 53 apex zones (no user-facing web services):
+        "awsdns-cn-00.com": "国外网站",
+        "awsdns-cn-3a.cn": "国外网站",
+        # Out-of-range boundaries must NOT match AWS Route 53 rules:
+        "xawsdns-cn-00.com": "兜底",
+        "awsdns-cn-00.co.uk": "兜底",
+        "ns.awsdns-cn-3f.cn": "中国大陆",
+        "awsdns-cn-aa.cn": "中国大陆",
         # Recovered finite-expansion & wildcard regexes in foreign-general:
         "apiproxy-device-prod-nlb-abc.amazonaws.com": "国外网站",
         "assets-mihayo.akamaized.net": "国外网站",
@@ -400,6 +457,7 @@ def main() -> None:
     print(
         f"Quantumult X validation passed: {len(remote_rules)} remote filter lists, "
         f"{total_wildcards} total HOST-WILDCARD rules (<100), "
+        f"subonly allowlist guardrails verified, "
         f"{len(BLOCK_HOSTS)} ad hosts blocked, {len(NORMAL_HOSTS)} normal hosts preserved, "
         f"{len(expected)} key routing assertions passed."
     )

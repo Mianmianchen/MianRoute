@@ -42,6 +42,17 @@ TARGETED_WILDCARD_REGEXES: dict[str, list[tuple[str, str]]] = {
     ],
 }
 
+# Explicitly reviewed subdomain-only (.+\.) regexes allowed to widen to O(1) HOST-SUFFIX.
+# These are Amazon Route 53 authoritative nameserver zones (only ns-*.awsdns-* hostnames
+# carry DNS service; apex domains have no user-facing web services). Restricting widening
+# to an explicit allowlist prevents future upstream subonly regexes from accidentally
+# matching normal apex domains.
+WIDENED_SUBONLY_TO_SUFFIX_REGEXES: frozenset[str] = frozenset({
+    r".+\.awsdns-[0-9][0-9]\.(co\.uk|com|net|org)$",
+    r".+\.awsdns-cn-[0-9][0-9]\.(biz|com|net|top)$",
+    r".+\.awsdns-cn-[0-9][a-e0-9]\.cn$",
+})
+
 DIRECT_FILES = (
     "ads",
     "lan",
@@ -143,6 +154,7 @@ def regex_to_qx_rules(pattern: str, max_expand: int = MAX_REGEX_EXPANSION) -> tu
 
     Returns (rules, mode) where mode is:
     - 'exact': 100% semantically equivalent conversion into HOST / HOST-SUFFIX / HOST-WILDCARD
+    - 'widened_suffix': explicitly allowlisted Route 53 subonly regex widened to HOST-SUFFIX
     - 'targeted_wildcard': explicitly reviewed Tencent Cloud COS Epic Games wildcard conversion
     - 'skipped': unbounded or non-convertible regex
     """
@@ -289,16 +301,18 @@ def regex_to_qx_rules(pattern: str, max_expand: int = MAX_REGEX_EXPANSION) -> tu
         return None, "skipped"
 
     rules: list[tuple[str, str]] = []
+    widened_suffix = False
     for item in sorted(set(expanded)):
         if not item:
             return None, "skipped"
         has_glob = "*" in item or "?" in item
         if mode == "subonly":
-            if has_glob:
-                rules.append(("HOST-WILDCARD", f"?*.{item}"))
-            else:
-                # Prefer O(1) HOST-SUFFIX over O(N) HOST-WILDCARD (e.g. Route53 awsdns-* zones).
+            if not has_glob and pattern in WIDENED_SUBONLY_TO_SUFFIX_REGEXES:
+                # Reviewed Route 53 awsdns-* zones: prefer O(1) HOST-SUFFIX over O(N) HOST-WILDCARD.
                 rules.append(("HOST-SUFFIX", item))
+                widened_suffix = True
+            else:
+                rules.append(("HOST-WILDCARD", f"?*.{item}"))
         elif mode == "suffix":
             if has_glob:
                 rules.append(("HOST-WILDCARD", item))
@@ -307,7 +321,7 @@ def regex_to_qx_rules(pattern: str, max_expand: int = MAX_REGEX_EXPANSION) -> tu
                 rules.append(("HOST-SUFFIX", item))
         else:
             rules.append(("HOST-WILDCARD" if has_glob else "HOST", item))
-    return rules, "exact"
+    return rules, ("widened_suffix" if widened_suffix else "exact")
 
 
 def extract_static_suffix(wildcard: str) -> str:
@@ -321,7 +335,7 @@ def extract_static_suffix(wildcard: str) -> str:
     return ".".join(reversed(kept))
 
 
-def format_qx_rules(name: str, data: dict) -> tuple[list[str], dict, int, int, int]:
+def format_qx_rules(name: str, data: dict) -> tuple[list[str], dict, int, int, int, int]:
     """Convert an Egern rule set dict into QX 3-column .list lines + stats."""
     lines: list[str] = []
     counts: dict[str, int] = {}
@@ -356,6 +370,7 @@ def format_qx_rules(name: str, data: dict) -> tuple[list[str], dict, int, int, i
         emit("HOST-WILDCARD", val)
 
     exact_regex = 0
+    widened_suffix_regex = 0
     targeted_wildcard_regex = 0
     skipped_regex = 0
     for pattern in data.get("domain_regex_set", []):
@@ -365,6 +380,8 @@ def format_qx_rules(name: str, data: dict) -> tuple[list[str], dict, int, int, i
             continue
         if mode == "exact":
             exact_regex += 1
+        elif mode == "widened_suffix":
+            widened_suffix_regex += 1
         else:
             targeted_wildcard_regex += 1
         for rule_type, val in translated:
@@ -388,7 +405,7 @@ def format_qx_rules(name: str, data: dict) -> tuple[list[str], dict, int, int, i
         emit("HOST-SUFFIX", "cn")
         emit("GEOIP", "CN")
 
-    return lines, counts, exact_regex, targeted_wildcard_regex, skipped_regex
+    return lines, counts, exact_regex, widened_suffix_regex, targeted_wildcard_regex, skipped_regex
 
 
 def write_list(out_dir: pathlib.Path, name: str, header: str, lines: list[str]) -> pathlib.Path:
@@ -445,6 +462,7 @@ def main() -> None:
 
     manifest_files: dict[str, dict] = {}
     exact_regex_by_file: dict[str, int] = {}
+    widened_suffix_by_file: dict[str, int] = {}
     targeted_wildcard_by_file: dict[str, int] = {}
     skipped_regex_by_file: dict[str, int] = {}
     output_paths: dict[str, pathlib.Path] = {}
@@ -466,10 +484,12 @@ def main() -> None:
     ex_regex_exact = 0
     ex_regex_skipped = 0
     for pattern in ex_data.get("domain_regex_set", []):
-        translated, _ = regex_to_qx_rules(pattern)
+        translated, ex_mode = regex_to_qx_rules(pattern)
         if translated is None:
             ex_regex_skipped += 1
             continue
+        if ex_mode != "exact":
+            raise ValueError(f"Unexpected non-exact conversion for ad exception regex: {pattern!r}")
         ex_regex_exact += 1
         base = extract_static_suffix(translated[0][1])
         bucket = "ads-exceptions-" + classify_ad_exception(base, indices)
@@ -490,18 +510,20 @@ def main() -> None:
     std_header = "# MianRoute Quantumult X native rule set; generated, no credentials.\n"
 
     for name, bucket_data in ex_buckets.items():
-        lines, counts, _, _, _ = format_qx_rules(name, bucket_data)
+        lines, counts, _, _, _, _ = format_qx_rules(name, bucket_data)
         output_paths[name] = write_list(out_dir, name, ad_header, lines)
         manifest_files[name] = counts
 
     # 2. Convert all standard rule files.
     for name in DIRECT_FILES:
-        lines, counts, exact_regex, targeted_wc, skipped_regex = format_qx_rules(name, loaded[name])
+        lines, counts, exact_regex, widened_suffix, targeted_wc, skipped_regex = format_qx_rules(name, loaded[name])
         header = ad_header if name == "ads" else std_header
         output_paths[name] = write_list(out_dir, name, header, lines)
         manifest_files[name] = counts
         if exact_regex:
             exact_regex_by_file[name] = exact_regex
+        if widened_suffix:
+            widened_suffix_by_file[name] = widened_suffix
         if targeted_wc:
             targeted_wildcard_by_file[name] = targeted_wc
         if skipped_regex:
@@ -543,7 +565,15 @@ def main() -> None:
             "into ads-exceptions-cn.list (中国大陆), ads-exceptions-priority.list (代理节点), and "
             "ads-exceptions-proxy.list (国外网站) ahead of ads.list."
         ),
+        "widened_suffix_note": (
+            "Three explicitly allowlisted Amazon Route 53 nameserver regexes (.+\\.awsdns-*, 950 unique "
+            "zones across foreign-general and cn-general) are intentionally converted to O(1) HOST-SUFFIX "
+            "instead of O(N) HOST-WILDCARD (?*.) to keep total HOST-WILDCARD rules below 100. This also "
+            "matches their unused apex domains; all other subdomain-only (.+\\.) regexes preserve strict "
+            "HOST-WILDCARD (?*.) semantics."
+        ),
         "exact_converted_regex_counts": exact_regex_by_file,
+        "widened_suffix_regex_counts": widened_suffix_by_file,
         "targeted_wildcard_regex_counts": targeted_wildcard_by_file,
         "skipped_domain_regex_counts": skipped_regex_by_file,
         "files": manifest_files,
