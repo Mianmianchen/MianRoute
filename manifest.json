@@ -1,10 +1,10 @@
 {
-  "asn_revision": "77a2e01bd54f3bf40395ffa731a45613b01fa72d",
+  "asn_revision": "0cd069acd35a6d41a33fec3b0c255dca74da4066",
   "asn_source": "https://github.com/ipverse/as-ip-blocks",
   "announced_ipv4_prefix_counts": {
     "24429": 255,
     "37963": 102,
-    "45102": 195,
+    "45102": 196,
     "134963": 90,
     "203513": 1,
     "45090": 78,
@@ -12,10 +12,10 @@
     "133478": 2,
     "137876": 1,
     "139341": 337,
-    "131486": 4,
+    "131486": 0,
     "137753": 5,
     "137787": 1,
-    "38365": 36,
+    "38365": 35,
     "55967": 18,
     "59025": 0,
     "63619": 0,
@@ -27,13 +27,13 @@
     "139799": 1,
     "133865": 12
   },
-  "merged_enterprise_ipv4_prefixes": 1300,
+  "merged_enterprise_ipv4_prefixes": 1296,
   "geoip_asset": {
-    "url": "https://github.com/XTLS/Xray-rules-dat/releases/download/20261214073333/geoip-full.dat.gz",
-    "digest": "sha256:a741d3d7cef4c51bf1f63c90c60beed0531d008a2c161278c64a5a8c8468c1fc"
+    "url": "https://github.com/XTLS/Xray-rules-dat/releases/download/20261215135310/geoip-full.dat.gz",
+    "digest": "sha256:6812f0c2aed13eae2f0b9558badcb9b838f3e488b61ab85b76a5e2a8782e384c"
   },
   "public_rule_sha256": {
-    "ads.yaml": "a9f7b784538c6eb85a42511a55d86ccc474e471ece8216e79fa931190f69623d",
+    "ads.yaml": "c366b6351b58f63ca2406d4ba68104a9ea0aac472b305614856861c94821770b",
     "ads-exceptions.yaml": "32466864ac684d51c49e7a5e6971c1f015131287dd7d24f1ad7b3a2a297698b0",
     "lan.yaml": "cb569db68bfe06af70bf5cc2d89db68fd67f713863b56ada7c8efc5973cc1b02",
     "proxy-priority.yaml": "3d3f814b19c8d6d62265d6f4aa49d64a25b87e883c1274ec35cd9249b27bb472",
@@ -45,8 +45,8 @@
     "cn-general.yaml": "7b195af7585646b5694139b2ddeb0c71c5ab0059c6f0b44c400de5aebe6b70d6"
   },
   "output_sha256": {
-    "mianroute-site.dat": "e492973328dba8b62dbcda9740ac36c61770c3fc10d9d023da04048759599e33",
-    "mianroute-ip.dat": "7092487d5fb4906a1ff96bd0f6bad965574604f0ef6a33a23f1f45d0749eda11",
+    "mianroute-site.dat": "ed5143a1c59e3be362b95c7db640379acd29f27228cd18303fca0ae4ec18ef7a",
+    "mianroute-ip.dat": "51cf26ab0a6e030069db0211ec4acdaf4571ab43e54e0a472a6301c85def5b8c",
     "routing.json": "a1cc20d753c2d10662b2fe49491b30d2a0a158c242fd3595bd39f2f6594339f3"
   }
 }
