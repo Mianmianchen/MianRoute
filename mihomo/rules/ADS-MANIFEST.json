@@ -11,17 +11,17 @@
       "commit": "0f12f0e31a52918b48223d4c702b477cf81ec2ae"
     },
     {
-      "url": "https://raw.githubusercontent.com/AdguardTeam/AdGuardSDNSFilter/9070a0a0c719cc6f830816572a72ac5e28c70e1e/Filters/filter.txt",
-      "sha256": "a70c90b1e74181effd050214684d332e40351e547f7ca2af52c0fb50cc1df52b",
+      "url": "https://raw.githubusercontent.com/AdguardTeam/AdGuardSDNSFilter/4fec1cb83ce7cc19759cd5512bcd99450d0043a6/Filters/filter.txt",
+      "sha256": "3037b0e696b73a847c3c2fa54beceefc0057793596f5767eeef2fea315caacff",
       "url_kind": "immutable_git_revision",
       "immutable_revision_verified": true,
       "snapshot_cache_name": "adguard.txt",
-      "snapshot_size_bytes": 5067396,
-      "commit": "9070a0a0c719cc6f830816572a72ac5e28c70e1e"
+      "snapshot_size_bytes": 5070430,
+      "commit": "4fec1cb83ce7cc19759cd5512bcd99450d0043a6"
     }
   ],
   "outputs": {
-    "ads.yaml": "218cc9ffebd78bb91b47c3ad7c26b3059ce5ce256e0a9a924596d1a4d2abdcf1",
+    "ads.yaml": "e2b1610c41da13a03cf3fe9de160210be26dae0896d3977c9dccfa6a4fe2a692",
     "ads-exceptions.yaml": "85f72e2b0631611322dbcd280b5d50232937682bc0807c2524b88af7d4851ce0"
   },
   "notes": [
