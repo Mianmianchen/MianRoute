@@ -1,17 +1,17 @@
 {
-  "asn_revision": "832173e0094c599ce75f6bf30ffa2fb5e8fdbee6",
+  "asn_revision": "e8c6771285e8319379cf1ecbd6020ac47a408152",
   "asn_source": "https://github.com/ipverse/as-ip-blocks",
   "announced_ipv4_prefix_counts": {
-    "24429": 255,
+    "24429": 257,
     "37963": 102,
     "45102": 195,
     "134963": 91,
     "203513": 1,
     "45090": 78,
-    "132203": 172,
+    "132203": 173,
     "133478": 2,
     "137876": 1,
-    "139341": 336,
+    "139341": 337,
     "131486": 0,
     "137753": 5,
     "137787": 1,
@@ -27,13 +27,13 @@
     "139799": 1,
     "133865": 12
   },
-  "merged_enterprise_ipv4_prefixes": 1292,
+  "merged_enterprise_ipv4_prefixes": 1296,
   "geoip_asset": {
-    "url": "https://github.com/XTLS/Xray-rules-dat/releases/download/20261217220616/geoip-full.dat.gz",
-    "digest": "sha256:e8c27ad4265bdbb807ad89465c298e9f3c1cec6461f6439bb87f8d8ba03a9eed"
+    "url": "https://github.com/XTLS/Xray-rules-dat/releases/download/20261218214717/geoip-full.dat.gz",
+    "digest": "sha256:3887bbd9aa733e9be49b82b2d54f5b484cb1a2b8939eb409a60a115ec496ea1d"
   },
   "public_rule_sha256": {
-    "ads.yaml": "cf097cb6a015b36b1d4a0180a05a1712dd9f130bc5d9aa3a35918444ade69dd2",
+    "ads.yaml": "97359c03d163e63c7778184753c692557e7cf9dbc1d8cdc32c0516748cfbfac0",
     "ads-exceptions.yaml": "32466864ac684d51c49e7a5e6971c1f015131287dd7d24f1ad7b3a2a297698b0",
     "lan.yaml": "cb569db68bfe06af70bf5cc2d89db68fd67f713863b56ada7c8efc5973cc1b02",
     "proxy-priority.yaml": "3d3f814b19c8d6d62265d6f4aa49d64a25b87e883c1274ec35cd9249b27bb472",
@@ -45,8 +45,8 @@
     "cn-general.yaml": "7b195af7585646b5694139b2ddeb0c71c5ab0059c6f0b44c400de5aebe6b70d6"
   },
   "output_sha256": {
-    "mianroute-site.dat": "1df779a11f4cc5c58e0441932ee931ddd792a852f697f9092f26a25f6e96e873",
-    "mianroute-ip.dat": "f97764d8d43385a577fdd35ec96c012be6f5f93b9d1ffd1902ffcc15728dab41",
+    "mianroute-site.dat": "b684646ee02a38608a6bb2d8ba208f7cad8f295f5aa17ca7e270655ced46afd0",
+    "mianroute-ip.dat": "78e236639d1968450a421973afc5829d496c57ad99406a3ccad37979ea36058d",
     "routing.json": "a1cc20d753c2d10662b2fe49491b30d2a0a158c242fd3595bd39f2f6594339f3"
   }
 }
