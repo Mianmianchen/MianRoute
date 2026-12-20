@@ -36,16 +36,16 @@
     "ads.yaml": "7492f128768ce0622d597efeaf61b1e8fc85f2f4535bf9c5f32eba48b97ee300",
     "ads-exceptions.yaml": "32466864ac684d51c49e7a5e6971c1f015131287dd7d24f1ad7b3a2a297698b0",
     "lan.yaml": "cb569db68bfe06af70bf5cc2d89db68fd67f713863b56ada7c8efc5973cc1b02",
-    "proxy-priority.yaml": "3d3f814b19c8d6d62265d6f4aa49d64a25b87e883c1274ec35cd9249b27bb472",
+    "proxy-priority.yaml": "e2aa336aebea8b5c8684995e3411cce0234c9b14b72375daf72110429dac9a68",
     "cn-services.yaml": "3edc17d2c4bdfabe5c7925f6deef90dbc0289cc4475aae2521c28cddf15a24be",
     "foreign-proxy.yaml": "9f52585f83cad649347b959a8eb9c0c6d8e49c8587ec61f84ebfb0949c2448bd",
     "apple-direct.yaml": "a960a2a46c38b6b6ff9de076efc5d347ec4ddaf98da4a8b5c9b93f8e2bc36a91",
     "apple-proxy.yaml": "c1e25b42328ded66eeed581e918f58634e72e9ceab0af49224b28c050ec1d100",
-    "foreign-general.yaml": "24920a9739979a354cbe4ef61e4fa155d69e45a2cb691eb8d7c5024901514231",
-    "cn-general.yaml": "7b195af7585646b5694139b2ddeb0c71c5ab0059c6f0b44c400de5aebe6b70d6"
+    "foreign-general.yaml": "9f3f3f3bd3bb7c1f98c972a825e60a7ae306f4ca52e840b34272b24b744eb4de",
+    "cn-general.yaml": "74f211bc6e5c7289298c2224ef19b5c90acc4479346293757eab43f2314c96f7"
   },
   "output_sha256": {
-    "mianroute-site.dat": "1ee8fb6b98474470dd46deabcef7066ddbd29dcd2bc98ab5505d602131d3a46b",
+    "mianroute-site.dat": "4c11eabb7f412838e64c33f2582cd7c3dc8dcb15c18146c5036e9fed567764a2",
     "mianroute-ip.dat": "a5a9ed29724fe07468e468e7f9c86ec64b0d80a4d515faa29aad14d3521494d3",
     "routing.json": "a1cc20d753c2d10662b2fe49491b30d2a0a158c242fd3595bd39f2f6594339f3"
   }
