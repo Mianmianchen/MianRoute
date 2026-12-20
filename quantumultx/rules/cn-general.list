@@ -351,7 +351,6 @@ HOST-SUFFIX,88cdn.com,MianRoute
 HOST-SUFFIX,88cha.com,MianRoute
 HOST-SUFFIX,8btc.com,MianRoute
 HOST-SUFFIX,8m2.net,MianRoute
-HOST-SUFFIX,900.la,MianRoute
 HOST-SUFFIX,900cha.com,MianRoute
 HOST-SUFFIX,91.com,MianRoute
 HOST-SUFFIX,917.com,MianRoute
@@ -764,6 +763,7 @@ HOST-SUFFIX,apple.www.letv.com,MianRoute
 HOST-SUFFIX,applogcdn.com,MianRoute
 HOST-SUFFIX,applysquare.com,MianRoute
 HOST-SUFFIX,applysquare.net,MianRoute
+HOST-SUFFIX,appmiaoda.com,MianRoute
 HOST-SUFFIX,appracle.com,MianRoute
 HOST-SUFFIX,appsimg.com,MianRoute
 HOST-SUFFIX,appvipshop.com,MianRoute
@@ -2371,6 +2371,8 @@ HOST-SUFFIX,findskill.com,MianRoute
 HOST-SUFFIX,finzfin.com,MianRoute
 HOST-SUFFIX,fixdown.com,MianRoute
 HOST-SUFFIX,fjsen.com,MianRoute
+HOST-SUFFIX,flashcat.cloud,MianRoute
+HOST-SUFFIX,flashduty.com,MianRoute
 HOST-SUFFIX,fliggy.com,MianRoute
 HOST-SUFFIX,flxdns.com,MianRoute
 HOST-SUFFIX,fly-airchina.com,MianRoute
@@ -4177,6 +4179,7 @@ HOST-SUFFIX,mnc007.mcc460.pub.3gppnetwork.org,MianRoute
 HOST-SUFFIX,mnc011.mcc460.pub.3gppnetwork.org,MianRoute
 HOST-SUFFIX,mnc015.mcc460.pub.3gppnetwork.org,MianRoute
 HOST-SUFFIX,mndqlib.net,MianRoute
+HOST-SUFFIX,moark.com,MianRoute
 HOST-SUFFIX,mob.com,MianRoute
 HOST-SUFFIX,mobads-logs.baidu.com,MianRoute
 HOST-SUFFIX,mobads-pre-config.cdn.bcebos.com,MianRoute
@@ -5245,6 +5248,7 @@ HOST-SUFFIX,t1tms.com,MianRoute
 HOST-SUFFIX,t1y5.com,MianRoute
 HOST-SUFFIX,t8tms.com,MianRoute
 HOST-SUFFIX,t9tms.com,MianRoute
+HOST-SUFFIX,tabbit.com,MianRoute
 HOST-SUFFIX,tacool.com,MianRoute
 HOST-SUFFIX,tadu.com,MianRoute
 HOST-SUFFIX,taichuan.com,MianRoute

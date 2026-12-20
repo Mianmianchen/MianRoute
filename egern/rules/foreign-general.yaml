@@ -1252,6 +1252,7 @@ domain_suffix_set:
 - alexanderstreet.com
 - alfa.me
 - alfabank.ru
+- alfabank.sale
 - alfabank.st
 - alfadirect.ru
 - alfera.com.hk
@@ -4226,6 +4227,7 @@ domain_suffix_set:
 - bokepvidz.com
 - boldgrid.com
 - bollywoodlife.com
+- bolt.new
 - boltdns.net
 - bondagecomixxx.net
 - bondagesex-xxx.com
@@ -6689,6 +6691,7 @@ domain_suffix_set:
 - doubleclick-cn.net
 - doubleclick.cn
 - doubleclick.com
+- doubleclick.ne.jp
 - doubleclick.net
 - doufurufabu.xyz
 - doujin-eromanga.com
@@ -8973,6 +8976,7 @@ domain_suffix_set:
 - g-tun.com
 - g-tvapp.com
 - g-xxxhub.com
+- g.ai
 - g.cn
 - g.co
 - g.dev
@@ -9801,6 +9805,8 @@ domain_suffix_set:
 - gopivotal.com
 - gopivotal.net
 - goporngate.com
+- goq.co.jp
+- goqsystem.com
 - goragay.com
 - gordonmoore.com
 - gorin.jp
@@ -13194,6 +13200,9 @@ domain_suffix_set:
 - lotcrap.com
 - louisvuitton.cn
 - louisvuitton.com
+- lovable.app
+- lovable.dev
+- lovableproject.com
 - lovart.ai
 - love-sextoys.co.uk
 - love4porn.com
@@ -16215,6 +16224,7 @@ domain_suffix_set:
 - opac-project.eu
 - openai.com
 - openai.org
+- openaifoundation.org
 - openaimerge.com
 - openamt.com
 - openapiplatform.com
@@ -19002,6 +19012,7 @@ domain_suffix_set:
 - sh-xuxingda.com
 - sh83.xyz
 - shadbase.com
+- shadcn.com
 - shadowcomplex.com
 - shadowlaunch.com
 - shadowslaves.com
@@ -20007,6 +20018,8 @@ domain_suffix_set:
 - sunbingo.co.uk
 - sundanceignite2016.com
 - sundayready.com
+- suno.ai
+- suno.com
 - sunporno.com
 - supadou.blogism.jp
 - supanimegames.com
@@ -20168,6 +20181,7 @@ domain_suffix_set:
 - t-ofp.ru
 - t-pulse.ru
 - t-splines.com
+- t-static-wv.ru
 - t-static.ru
 - t-stekovka.ru
 - t-tech.dev
@@ -20180,6 +20194,7 @@ domain_suffix_set:
 - t.me
 - t2.ru
 - t66y.com
+- tabbit.ai
 - taboola.com
 - tabooporn.tv
 - tabooporns.com
@@ -20253,6 +20268,7 @@ domain_suffix_set:
 - taylorfrancis.com
 - tb-esim.ru
 - tb.pro
+- tb.ru
 - tbank-online.com
 - tbank.ru
 - tbib.org
@@ -20673,6 +20689,7 @@ domain_suffix_set:
 - timestalks.com
 - timeweb.cloud
 - timeweb.com
+- timeweb.org
 - timeweb.tech
 - timewebcloud.kz
 - timi1.me
@@ -21034,6 +21051,7 @@ domain_suffix_set:
 - turbo.com
 - turbogvideos.com
 - turbopages.org
+- turborepo.dev
 - turborepo.org
 - turbotax.com
 - turkeyblocks.org
@@ -21064,8 +21082,11 @@ domain_suffix_set:
 - tvnaviweb.jp
 - tvoyodbo.online
 - tvpromise.com
+- tw1.ru
+- tw1.su
 - tw985.com
 - twavking.com
+- twc1.net
 - twca.com.tw
 - twcomix.com
 - twcstorage.ru
@@ -21244,6 +21265,7 @@ domain_suffix_set:
 - uncensoredsexparties.com
 - underhentai.net
 - underlords.com
+- undetectable.ai
 - unext-info.jp
 - unext.co.jp
 - unext.jp
@@ -21366,6 +21388,9 @@ domain_suffix_set:
 - v-av.com
 - v.gd
 - v.ps
+- v0.app
+- v0.com
+- v0.dev
 - v2ex.co
 - v2ex.com
 - v2fly.org
@@ -21527,7 +21552,9 @@ domain_suffix_set:
 - vepornhd.club
 - veporno.net
 - vercel-dns.com
+- vercel-insights.com
 - vercel-status.com
+- vercel-storage.com
 - vercel.app
 - vercel.blog
 - vercel.com
@@ -22470,6 +22497,7 @@ domain_suffix_set:
 - webpkgcache.com
 - webrtc.org
 - website-files.com
+- webtm.ru
 - webtoons.com
 - webtoonscorp.com
 - webtype.com
@@ -23829,6 +23857,7 @@ domain_suffix_set:
 - youtrannytube.com
 - youtu.be
 - youtube
+- youtube-3rd-party.com
 - youtube-nocookie.com
 - youtube.ae
 - youtube.al
@@ -24102,6 +24131,7 @@ domain_suffix_set:
 - zeronet.io
 - zert.ch
 - zettai-ero.com
+- zh.okaapps.com
 - zh99.net
 - zhaimankan.com
 - zhainanjidi.xyz
@@ -24280,6 +24310,7 @@ domain_set:
 - amp-api-edge-lb-cn.itunes-apple.com.akadns.net
 - amp-api-edge-lb.itunes-apple.com.akadns.net
 - amp-api-edge.apps.apple.com
+- amp-api-edge.media.apple.com
 - amp-api-edge.music.apple.com
 - amp-api-search-edge.apps.apple.com
 - amp-api-updates.apps.apple.com
@@ -24850,6 +24881,7 @@ domain_set:
 - sa78gs.wpc.edgecastcdn.net
 - safebrowsing-cache.google.com
 - safebrowsing.googleapis.com
+- sandbox.itunes.apple.com
 - sdx.microsoft.com
 - se-edge.itunes.apple.com
 - se2.itunes.apple.com
@@ -25146,7 +25178,6 @@ domain_regex_set:
 - .+\.awsdns-cn-[0-9][0-9]\.(biz|com|net|top)$
 - .+\.awsdns-cn-[0-9][a-e0-9]\.cn$
 - .+\.dkr\.ecr\.[^\.]+\.amazonaws\.com$
-- ^(.+\.)*zh\.okaapps\.com$
 - ^[0-9]+vod-adaptive\.akamaized\.net$
 - ^cdn\d-epicgames-\d+\.file\.myqcloud\.com$
 - ^chatgpt-async-webps-prod-\S+-\d+\.webpubsub\.azure\.com$

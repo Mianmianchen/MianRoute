@@ -1434,6 +1434,7 @@ HOST-SUFFIX,docs.new,MianRoute
 HOST-SUFFIX,doubleclick-cn.net,MianRoute
 HOST-SUFFIX,doubleclick.cn,MianRoute
 HOST-SUFFIX,doubleclick.com,MianRoute
+HOST-SUFFIX,doubleclick.ne.jp,MianRoute
 HOST-SUFFIX,doubleclick.net,MianRoute
 HOST-SUFFIX,episodic.com,MianRoute
 HOST-SUFFIX,fastlane.ci,MianRoute
@@ -1454,6 +1455,7 @@ HOST-SUFFIX,foofle.com,MianRoute
 HOST-SUFFIX,froogle.com,MianRoute
 HOST-SUFFIX,fuchsia.dev,MianRoute
 HOST-SUFFIX,g-tun.com,MianRoute
+HOST-SUFFIX,g.ai,MianRoute
 HOST-SUFFIX,g.cn,MianRoute
 HOST-SUFFIX,g.co,MianRoute
 HOST-SUFFIX,g.dev,MianRoute
@@ -1928,6 +1930,7 @@ HOST-SUFFIX,xn--qcka1pmc,MianRoute
 HOST-SUFFIX,xplr.co,MianRoute
 HOST-SUFFIX,youtu.be,MianRoute
 HOST-SUFFIX,youtube,MianRoute
+HOST-SUFFIX,youtube-3rd-party.com,MianRoute
 HOST-SUFFIX,youtube-nocookie.com,MianRoute
 HOST-SUFFIX,youtube.ae,MianRoute
 HOST-SUFFIX,youtube.al,MianRoute

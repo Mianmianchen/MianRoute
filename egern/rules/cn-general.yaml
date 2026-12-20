@@ -352,7 +352,6 @@ domain_suffix_set:
 - 88cha.com
 - 8btc.com
 - 8m2.net
-- 900.la
 - 900cha.com
 - 91.com
 - 917.com
@@ -765,6 +764,7 @@ domain_suffix_set:
 - applogcdn.com
 - applysquare.com
 - applysquare.net
+- appmiaoda.com
 - appracle.com
 - appsimg.com
 - appvipshop.com
@@ -2372,6 +2372,8 @@ domain_suffix_set:
 - finzfin.com
 - fixdown.com
 - fjsen.com
+- flashcat.cloud
+- flashduty.com
 - fliggy.com
 - flxdns.com
 - fly-airchina.com
@@ -4178,6 +4180,7 @@ domain_suffix_set:
 - mnc011.mcc460.pub.3gppnetwork.org
 - mnc015.mcc460.pub.3gppnetwork.org
 - mndqlib.net
+- moark.com
 - mob.com
 - mobads-logs.baidu.com
 - mobads-pre-config.cdn.bcebos.com
@@ -5246,6 +5249,7 @@ domain_suffix_set:
 - t1y5.com
 - t8tms.com
 - t9tms.com
+- tabbit.com
 - tacool.com
 - tadu.com
 - taichuan.com

@@ -1,5 +1,5 @@
 {
-  "geosite_sha256": "fad8ad3e1fe4ad006ea22b8fdd999c8ab1802fc7eb9a71f6ec4524ef1feb73f4",
+  "geosite_sha256": "bd1a346cc532bc0800067cfd04542d5c5ef7e6e065a2b6e4b8a82f66927ba8d0",
   "files": {
     "apple-direct": {
       "domain_suffix_set": 5,
@@ -24,7 +24,7 @@
       "domain_set": 3499
     },
     "proxy-priority": {
-      "domain_suffix_set": 2105,
+      "domain_suffix_set": 2108,
       "domain_set": 203,
       "domain_regex_set": 2
     },
@@ -34,12 +34,12 @@
       "domain_regex_set": 3
     },
     "foreign-general": {
-      "domain_suffix_set": 24209,
-      "domain_set": 787,
-      "domain_regex_set": 158
+      "domain_suffix_set": 24239,
+      "domain_set": 789,
+      "domain_regex_set": 157
     },
     "cn-general": {
-      "domain_suffix_set": 6805,
+      "domain_suffix_set": 6809,
       "domain_set": 44,
       "domain_regex_set": 3,
       "asn_set": 24
@@ -70,10 +70,10 @@
     "cn-services.yaml": "3edc17d2c4bdfabe5c7925f6deef90dbc0289cc4475aae2521c28cddf15a24be",
     "ads-exceptions.yaml": "32466864ac684d51c49e7a5e6971c1f015131287dd7d24f1ad7b3a2a297698b0",
     "ads.yaml": "7492f128768ce0622d597efeaf61b1e8fc85f2f4535bf9c5f32eba48b97ee300",
-    "proxy-priority.yaml": "3d3f814b19c8d6d62265d6f4aa49d64a25b87e883c1274ec35cd9249b27bb472",
+    "proxy-priority.yaml": "e2aa336aebea8b5c8684995e3411cce0234c9b14b72375daf72110429dac9a68",
     "foreign-proxy.yaml": "9f52585f83cad649347b959a8eb9c0c6d8e49c8587ec61f84ebfb0949c2448bd",
-    "foreign-general.yaml": "24920a9739979a354cbe4ef61e4fa155d69e45a2cb691eb8d7c5024901514231",
-    "cn-general.yaml": "7b195af7585646b5694139b2ddeb0c71c5ab0059c6f0b44c400de5aebe6b70d6",
+    "foreign-general.yaml": "9f3f3f3bd3bb7c1f98c972a825e60a7ae306f4ca52e840b34272b24b744eb4de",
+    "cn-general.yaml": "74f211bc6e5c7289298c2224ef19b5c90acc4479346293757eab43f2314c96f7",
     "lan.yaml": "cb569db68bfe06af70bf5cc2d89db68fd67f713863b56ada7c8efc5973cc1b02"
   }
 }
