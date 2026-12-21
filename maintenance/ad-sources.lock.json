@@ -1,22 +1,22 @@
 {
   "files": {
     "hagezi/dns-blocklists/wildcard/pro-onlydomains.txt": {
-      "revision": "222c4e8a88ba791909342f77dcb7a03219618889",
-      "sha256": "fb353b26e00405e400b65cd12d701f5c3a2fbb275196af0632c8da3e57b9c5d6",
-      "bytes": 4768770,
-      "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/222c4e8a88ba791909342f77dcb7a03219618889/wildcard/pro-onlydomains.txt"
+      "revision": "0acbd1043d9acceb608cbb1d8852b04d8d06171e",
+      "sha256": "447740e00a7f4753eb48ca901dc095412e05c3178b366803dc3c910b66cb2a11",
+      "bytes": 4828453,
+      "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/0acbd1043d9acceb608cbb1d8852b04d8d06171e/wildcard/pro-onlydomains.txt"
     },
     "AdguardTeam/AdGuardSDNSFilter/Filters/filter.txt": {
-      "revision": "100982b2a3bdae7dbea2dac27973a1d5d478ac44",
-      "sha256": "51afa1e7aff2595bef2c2bde817811a702a37f811ba4973e41de393beef643f8",
-      "bytes": 5090806,
-      "url": "https://raw.githubusercontent.com/AdguardTeam/AdGuardSDNSFilter/100982b2a3bdae7dbea2dac27973a1d5d478ac44/Filters/filter.txt"
+      "revision": "3704a48c4ca30da1ce09552c5979931d7f9a0937",
+      "sha256": "6cf3d1606914fd965153f1f1064f867ab18f0c546a32646b60ccf1eab27bca04",
+      "bytes": 5095275,
+      "url": "https://raw.githubusercontent.com/AdguardTeam/AdGuardSDNSFilter/3704a48c4ca30da1ce09552c5979931d7f9a0937/Filters/filter.txt"
     },
     "easylist/easylist/easylist/easylist_adservers.txt": {
-      "revision": "93a8b9c3457fd26bccf7ba40beb070e1f4b99956",
-      "sha256": "f9704f67de29f16ea050a0fe5caf57c69c1bd73d0cfc3823eb272dd174c44963",
-      "bytes": 1099804,
-      "url": "https://raw.githubusercontent.com/easylist/easylist/93a8b9c3457fd26bccf7ba40beb070e1f4b99956/easylist/easylist_adservers.txt"
+      "revision": "ab91ee810385cd2e67f335daeba23aa962b42780",
+      "sha256": "3884940d9b8850c5d89236f54081be9b7d0d32655f60630596092eeaf3fd43b9",
+      "bytes": 1104484,
+      "url": "https://raw.githubusercontent.com/easylist/easylist/ab91ee810385cd2e67f335daeba23aa962b42780/easylist/easylist_adservers.txt"
     },
     "easylist/easylist/easylist/easylist_adservers_popup.txt": {
       "revision": "3f29dce80f22a808eb716ae21f9f98103deb1710",
@@ -91,16 +91,16 @@
       "url": "https://raw.githubusercontent.com/AdguardTeam/cname-trackers/bf41e00d1496cf39c0ccd9897afd1135cf474efd/data/combined_disguised_mail_trackers_justdomains.txt"
     },
     "publicsuffix/list/public_suffix_list.dat": {
-      "revision": "12c041cdee5e0c1f58bbb79e9b5bb8866d556023",
-      "sha256": "4354ae7182c0999108c563b45831db34692a7deb5c1721cff458be0be115eb0e",
-      "bytes": 353761,
-      "url": "https://raw.githubusercontent.com/publicsuffix/list/12c041cdee5e0c1f58bbb79e9b5bb8866d556023/public_suffix_list.dat"
+      "revision": "d05b01ec35110f1268d564f005a2b9d9eb48b9b0",
+      "sha256": "47ec241f7cd39f4a6600aef3ac9c7ccfaa4a4125013b26f5a7e39da9a42f6194",
+      "bytes": 354685,
+      "url": "https://raw.githubusercontent.com/publicsuffix/list/d05b01ec35110f1268d564f005a2b9d9eb48b9b0/public_suffix_list.dat"
     }
   },
   "counts": {
-    "suffix": 349599,
-    "exact": 3513,
+    "suffix": 352360,
+    "exact": 3505,
     "exceptions": 122,
-    "supplemental_exact": 633
+    "supplemental_exact": 625
   }
 }
