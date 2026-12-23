@@ -1,5 +1,5 @@
 {
-  "asn_revision": "57e4d9f4e97938aea03956f16680221ae109f92b",
+  "asn_revision": "613b14e188c8f8ec06eda8135e74c091c8f57e14",
   "asn_source": "https://github.com/ipverse/as-ip-blocks",
   "announced_ipv4_prefix_counts": {
     "24429": 256,
@@ -11,8 +11,8 @@
     "132203": 173,
     "133478": 2,
     "137876": 1,
-    "139341": 337,
-    "131486": 0,
+    "139341": 336,
+    "131486": 4,
     "137753": 5,
     "137787": 1,
     "38365": 35,
@@ -27,13 +27,13 @@
     "139799": 1,
     "133865": 12
   },
-  "merged_enterprise_ipv4_prefixes": 1295,
+  "merged_enterprise_ipv4_prefixes": 1298,
   "geoip_asset": {
-    "url": "https://github.com/XTLS/Xray-rules-dat/releases/download/20261222001533/geoip-full.dat.gz",
-    "digest": "sha256:a67ae32d87ed91899c4921db833767c2bfe6f1934e0c3bdcc637259bfe4ff2d7"
+    "url": "https://github.com/XTLS/Xray-rules-dat/releases/download/20261222225225/geoip-full.dat.gz",
+    "digest": "sha256:035ed9950ccb55dafd6eec0b8c3b19fbaf0293f207cdd5e36c2388bba28b95bb"
   },
   "public_rule_sha256": {
-    "ads.yaml": "44129b12b1aef4cda688097bf5fa47885932a156634e03cbb4c73ecaeea922f3",
+    "ads.yaml": "855824f10059fe703443a4417f4c729584a9dd57d42664add526bb181bca0313",
     "ads-exceptions.yaml": "32466864ac684d51c49e7a5e6971c1f015131287dd7d24f1ad7b3a2a297698b0",
     "lan.yaml": "cb569db68bfe06af70bf5cc2d89db68fd67f713863b56ada7c8efc5973cc1b02",
     "proxy-priority.yaml": "e2aa336aebea8b5c8684995e3411cce0234c9b14b72375daf72110429dac9a68",
@@ -45,8 +45,8 @@
     "cn-general.yaml": "74f211bc6e5c7289298c2224ef19b5c90acc4479346293757eab43f2314c96f7"
   },
   "output_sha256": {
-    "mianroute-site.dat": "6674f15f824ed392dafdee02e2052b54fd3b03127ce2956d74d69ee78e36f8e0",
-    "mianroute-ip.dat": "96920b9f790bc245629ffe812d935551487761c2db62ff56954851457c19a4af",
+    "mianroute-site.dat": "17f71f3882fcf04fbe70948229ba1f88eac31fb3d0e86264a11110b21aa81c5a",
+    "mianroute-ip.dat": "4b9f5ee3e8a876e404d529b8027f202bb811ed52e75ec021ed27a0432bd4621d",
     "routing.json": "a1cc20d753c2d10662b2fe49491b30d2a0a158c242fd3595bd39f2f6594339f3"
   }
 }
