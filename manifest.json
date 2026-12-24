@@ -33,7 +33,7 @@
     "digest": "sha256:9a7c500b79af35e81daeec0735f306b3074b8e156613e6a3f80aa00e6f058f8c"
   },
   "public_rule_sha256": {
-    "ads.yaml": "20a5c720645ad6a2556b92f1bee1e3fc28607a66310b5d2132b0e59e13114568",
+    "ads.yaml": "55023d5d2d2ec4dda826d3dd504e79f573c3d8ec298028355b5ac60f7f8994c8",
     "ads-exceptions.yaml": "32466864ac684d51c49e7a5e6971c1f015131287dd7d24f1ad7b3a2a297698b0",
     "lan.yaml": "cb569db68bfe06af70bf5cc2d89db68fd67f713863b56ada7c8efc5973cc1b02",
     "proxy-priority.yaml": "e2aa336aebea8b5c8684995e3411cce0234c9b14b72375daf72110429dac9a68",
@@ -45,7 +45,7 @@
     "cn-general.yaml": "74f211bc6e5c7289298c2224ef19b5c90acc4479346293757eab43f2314c96f7"
   },
   "output_sha256": {
-    "mianroute-site.dat": "aaaab7aebeac7a72c9c18d1590ccd85757732bc6f0d0f8c2b026992d35c4b8fe",
+    "mianroute-site.dat": "39ac7b44fb5e16a46bf85c1f52775374387bc15ecb9e7bee069024dc894ef9f7",
     "mianroute-ip.dat": "77054787c5fa9203c68e2676248c5acebf96e571b69156d496faeddace56929c",
     "routing.json": "a1cc20d753c2d10662b2fe49491b30d2a0a158c242fd3595bd39f2f6594339f3"
   }
