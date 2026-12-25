@@ -56,7 +56,6 @@ payload:
 - DOMAIN-REGEX,(?:^|\.)static\-v.*\.trbo\.com$
 - DOMAIN-REGEX,(?:^|\.)api\-v.*\.trbo\.com$
 - DOMAIN-REGEX,(?:^|\.)brm\-core\-.*\.brsrvr\.com$
-- DOMAIN-SUFFIX,marketing.net.idealo-partner.com
 - DOMAIN-SUFFIX,netatmo.commander1.com
 - DOMAIN-SUFFIX,vcentry3.valuecommerce.ne.jp
 - DOMAIN-SUFFIX,id.i2i.jp
