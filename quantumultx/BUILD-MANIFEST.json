@@ -43,8 +43,8 @@
       "HOST-WILDCARD": 20
     },
     "ads": {
-      "HOST-SUFFIX": 352697,
-      "HOST": 3496
+      "HOST-SUFFIX": 353393,
+      "HOST": 3477
     },
     "lan": {
       "HOST-SUFFIX": 118,
@@ -88,7 +88,7 @@
     }
   },
   "source_egern_sha256": {
-    "ads.yaml": "0a85afb56ce9455a6d09f80bf73f84a1bf7743b6686cdd04df6afae955d71a64",
+    "ads.yaml": "c6146e83b9319e1ad28e9b8f6ee7f0cb24a4038348e35d2cc6d8b7c7a96679ce",
     "ads-exceptions.yaml": "f9ae534f426a0e5d470e666d5cf49fae2e8b1a45c37889cd4313342e012be60d",
     "apple-direct.yaml": "a960a2a46c38b6b6ff9de076efc5d347ec4ddaf98da4a8b5c9b93f8e2bc36a91",
     "apple-proxy.yaml": "c1e25b42328ded66eeed581e918f58634e72e9ceab0af49224b28c050ec1d100",
@@ -103,7 +103,7 @@
     "ads-exceptions-cn.list": "ba5e91a549fed1b56b9277a1f6e75ae83e2b4fb8108ca2a63c6d23f93553a666",
     "ads-exceptions-priority.list": "d9b2511f098ae8ed65c6355a992a110ea2e34e4acd44c22e250e20e35f4b2cd0",
     "ads-exceptions-proxy.list": "b464fe911a0ec93d131d5265b3a60f6d13dbefe8dd2eedd65705ff1e22c93a18",
-    "ads.list": "c17224f9ce1a48cb2ce811e9358fbaee4ae62fcacb7633fd75fde14582a26884",
+    "ads.list": "70b9950ed98c6c32f2c1a40144f12d4a7c735672d68e9c5243735456f7e63fd9",
     "lan.list": "8bb554e76be229f06a0bcb979b2e4a5dc1e0d3c3a7333d8a4a2d41cc3527cd65",
     "proxy-priority.list": "87028f79fb084b905fd33f06f1be5b9cf3dcce208547310bf23aaa159a242bdf",
     "cn-services.list": "5c98b4abae79488f64942884e057f863f8ea2fa9e5c2d0b2b2c1e9fb54ffc4c5",
