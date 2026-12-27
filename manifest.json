@@ -1,11 +1,11 @@
 {
-  "asn_revision": "8131c3523ab1cf1eb7d3f111a4be3df26a1e221a",
+  "asn_revision": "9237c14a6d70a7af5423c2bb832b5bedca11c4c0",
   "asn_source": "https://github.com/ipverse/as-ip-blocks",
   "announced_ipv4_prefix_counts": {
     "24429": 260,
     "37963": 102,
     "45102": 196,
-    "134963": 91,
+    "134963": 93,
     "203513": 1,
     "45090": 78,
     "132203": 177,
@@ -27,13 +27,13 @@
     "139799": 1,
     "133865": 12
   },
-  "merged_enterprise_ipv4_prefixes": 1306,
+  "merged_enterprise_ipv4_prefixes": 1308,
   "geoip_asset": {
-    "url": "https://github.com/XTLS/Xray-rules-dat/releases/download/20261225223848/geoip-full.dat.gz",
-    "digest": "sha256:ff17bb5870a7a577da3064b098550e405e2a99ed371c2d8bd7cf3cfde744cd9e"
+    "url": "https://github.com/XTLS/Xray-rules-dat/releases/download/20261226213447/geoip-full.dat.gz",
+    "digest": "sha256:69cbbe6ca25cafcdf0817daf16c0bd8e3843cb9c8606cbc8833dbfe2c1285969"
   },
   "public_rule_sha256": {
-    "ads.yaml": "12405f5b9a2226877a2cdacd27451ca18d1f1bcd1fa023d2e776d35130d4212f",
+    "ads.yaml": "99915911722b27e29a93706c5f418c71ecbdacae545dd1fdb9613e3b01060d71",
     "ads-exceptions.yaml": "f9ae534f426a0e5d470e666d5cf49fae2e8b1a45c37889cd4313342e012be60d",
     "lan.yaml": "cb569db68bfe06af70bf5cc2d89db68fd67f713863b56ada7c8efc5973cc1b02",
     "proxy-priority.yaml": "e2aa336aebea8b5c8684995e3411cce0234c9b14b72375daf72110429dac9a68",
@@ -45,8 +45,8 @@
     "cn-general.yaml": "74f211bc6e5c7289298c2224ef19b5c90acc4479346293757eab43f2314c96f7"
   },
   "output_sha256": {
-    "mianroute-site.dat": "d10f5c1b386e3d48b71258ba0a46b3636265719ded4a6cb06e51bd932114e714",
-    "mianroute-ip.dat": "7f585b78f54f2a73f211243bd15f08681bee9fa0271af15489d52b4571569e64",
+    "mianroute-site.dat": "63ff4992ee9a007896cb455c3a730b2568be4551681f17fcd9eab1e53b9edbbf",
+    "mianroute-ip.dat": "d9b5870a6a5f80ce41d49d0eec619da9dea13fa68a05f8e504a7c3891861df46",
     "routing.json": "a1cc20d753c2d10662b2fe49491b30d2a0a158c242fd3595bd39f2f6594339f3"
   }
 }
