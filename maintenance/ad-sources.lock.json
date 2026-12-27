@@ -1,22 +1,22 @@
 {
   "files": {
     "hagezi/dns-blocklists/wildcard/pro-onlydomains.txt": {
-      "revision": "d4e5583a4777858b70f09827c6739f07d54adb5b",
-      "sha256": "3aa6f7df91be69798825e75245d0d2d6203097989b1c74d6d4bc474d21672fb8",
-      "bytes": 4853197,
-      "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/d4e5583a4777858b70f09827c6739f07d54adb5b/wildcard/pro-onlydomains.txt"
+      "revision": "02af329c15494abf313b6798c9a870bc05009e3b",
+      "sha256": "b8439d9fd13a9c66e9275e74c6f73c24d53a1d7fb662aec4c1fea72ffec17351",
+      "bytes": 4814540,
+      "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/02af329c15494abf313b6798c9a870bc05009e3b/wildcard/pro-onlydomains.txt"
     },
     "AdguardTeam/AdGuardSDNSFilter/Filters/filter.txt": {
-      "revision": "1331fcc90088e65e69bf049f1de67a32a6cc5c49",
-      "sha256": "098770230cc9bd20dafbe5c97bbcb74886c6445accd1c080a0dd53c5d6d32255",
-      "bytes": 5105315,
-      "url": "https://raw.githubusercontent.com/AdguardTeam/AdGuardSDNSFilter/1331fcc90088e65e69bf049f1de67a32a6cc5c49/Filters/filter.txt"
+      "revision": "faeedc53a6a921993e842408bf4a6aee73a8c39a",
+      "sha256": "3c210db089dbab2835da18882b927c1e2559695c5b639998b0ed617073f9bfe2",
+      "bytes": 5110343,
+      "url": "https://raw.githubusercontent.com/AdguardTeam/AdGuardSDNSFilter/faeedc53a6a921993e842408bf4a6aee73a8c39a/Filters/filter.txt"
     },
     "easylist/easylist/easylist/easylist_adservers.txt": {
-      "revision": "9fa71dbf8bbfc7a2c35eac1d1b0c13fa532a833c",
-      "sha256": "f429a39fcdf0a296c8e9780939bcceb1bae720d03d61e2584a9595c132b04d04",
-      "bytes": 1143423,
-      "url": "https://raw.githubusercontent.com/easylist/easylist/9fa71dbf8bbfc7a2c35eac1d1b0c13fa532a833c/easylist/easylist_adservers.txt"
+      "revision": "89178a29dc4726656d9c5a35864d0ffd59e7fa90",
+      "sha256": "d97b74d6ba92c2304730d044c2faba0a0ba745f27d2c9d59815f623340d48e24",
+      "bytes": 1148129,
+      "url": "https://raw.githubusercontent.com/easylist/easylist/89178a29dc4726656d9c5a35864d0ffd59e7fa90/easylist/easylist_adservers.txt"
     },
     "easylist/easylist/easylist/easylist_adservers_popup.txt": {
       "revision": "3f29dce80f22a808eb716ae21f9f98103deb1710",
@@ -98,9 +98,9 @@
     }
   },
   "counts": {
-    "suffix": 353447,
-    "exact": 3485,
+    "suffix": 351443,
+    "exact": 3480,
     "exceptions": 121,
-    "supplemental_exact": 605
+    "supplemental_exact": 600
   }
 }
