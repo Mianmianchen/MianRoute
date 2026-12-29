@@ -1,17 +1,17 @@
 {
-  "asn_revision": "f16cb87e19a1b1818e0a32b3dcd9c5f26315fac0",
+  "asn_revision": "a027d12d9196f2539b30b27201b18709a66e9b8f",
   "asn_source": "https://github.com/ipverse/as-ip-blocks",
   "announced_ipv4_prefix_counts": {
-    "24429": 260,
+    "24429": 258,
     "37963": 102,
-    "45102": 196,
+    "45102": 195,
     "134963": 93,
     "203513": 1,
     "45090": 78,
     "132203": 177,
     "133478": 2,
     "137876": 1,
-    "139341": 335,
+    "139341": 333,
     "131486": 4,
     "137753": 5,
     "137787": 1,
@@ -27,7 +27,7 @@
     "139799": 1,
     "133865": 12
   },
-  "merged_enterprise_ipv4_prefixes": 1308,
+  "merged_enterprise_ipv4_prefixes": 1303,
   "geoip_asset": {
     "url": "https://github.com/XTLS/Xray-rules-dat/releases/download/20261227220010/geoip-full.dat.gz",
     "digest": "sha256:9fa93264d550c0648a7f4e07e5f80907d1307ff0a4c0afa59e42915ec8b071f3"
@@ -46,7 +46,7 @@
   },
   "output_sha256": {
     "mianroute-site.dat": "c50266fc6bd7b97022cb51a585bca741039c5b8aef86117467859a5e0c3d3e67",
-    "mianroute-ip.dat": "d9b5870a6a5f80ce41d49d0eec619da9dea13fa68a05f8e504a7c3891861df46",
+    "mianroute-ip.dat": "b6f1e735fa550e5b3e35bdf08a8ed956b99a5f68f03f94c18730de1a2e920c41",
     "routing.json": "a1cc20d753c2d10662b2fe49491b30d2a0a158c242fd3595bd39f2f6594339f3"
   }
 }
