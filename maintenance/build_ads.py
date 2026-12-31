@@ -65,33 +65,92 @@ def fetch(url, api=False):
         try:
             with urlopen(Request(url, headers=headers), timeout=90) as response:
                 return response.read()
-        except OSError:
-            if attempt == 2:
-                raise
+        except OSError as exc:
+            if attempt == 2 or getattr(exc, "code", None) == 404:
+                raise OSError(f"Cannot fetch {url}: {exc}") from exc
             time.sleep(2 ** attempt)
 
-def inputs(refresh, old):
-    for repo, (branch, files) in INPUTS.items():
-        if refresh:
-            api = "https://api.github.com/repos/" + repo + "/commits/" + branch
-            rev = json.loads(fetch(api, api=True))["sha"]
-        for path, kind in files.items():
-            key = repo + "/" + path
-            previous = old.get(key, {})
-            pin = rev if refresh else previous["revision"]
-            if not re.fullmatch("[a-f0-9]{40}", pin):
-                raise ValueError("Invalid source revision: " + key)
-            url = "https://raw.githubusercontent.com/" + repo + "/" + pin + "/" + quote(path)
-            print('Reading', key, pin, flush=True)
+HAGEZI = "hagezi/dns-blocklists"
+GITLAB_RAW = "https://gitlab.com/hagezi/mirror/-/raw/"
+GITLAB_BRANCH = "https://gitlab.com/api/v4/projects/81111619/repository/branches/main"
+CACHE = os.environ.get("MIANROUTE_AD_CACHE")
+
+def snapshot_url(repo, path, pin, mirror):
+    if not re.fullmatch("[a-f0-9]{40}", pin):
+        raise ValueError(f"Invalid source revision: {repo}/{path}")
+    if mirror:
+        if repo != HAGEZI:
+            raise ValueError("Unexpected mirror for " + repo)
+        return GITLAB_RAW + pin + "/dns-blocklists/" + quote(path)
+    return "https://raw.githubusercontent.com/" + repo + "/" + pin + "/" + quote(path)
+
+def read_snapshot(repo, files, old, source):
+    # Resolve once per repository. Never send a GitHub token to the mirror.
+    if source == "github":
+        api = f"https://api.github.com/repos/{repo}/commits/{INPUTS[repo][0]}"
+        pin = json.loads(fetch(api, api=True))["sha"]
+    elif source == "gitlab":
+        pin = json.loads(fetch(GITLAB_BRANCH))["commit"]["id"]
+
+    for path, kind in files.items():
+        key = repo + "/" + path
+        previous = old.get(key, {})
+        mirror = source == "gitlab"
+        cached = Path(CACHE) / key if CACHE else None
+        if source == "locked":
+            pin = previous["revision"]
+            mirror = previous["url"].startswith(GITLAB_RAW)
+        url = snapshot_url(repo, path, pin, mirror)
+        print("Reading", key, url, flush=True)
+        data = None
+        if source == "locked" and cached and cached.is_file():
+            candidate = cached.read_bytes()
+            if digest(candidate) == previous["sha256"]:
+                data = candidate
+                print("Using verified cache for", key, flush=True)
+        if data is None:
             data = fetch(url)
-            sha = digest(data)
-            if not refresh and previous["sha256"] != sha:
-                raise ValueError("Pinned input digest mismatch: " + key)
-            if not data.strip() or (previous and len(data) < 0.6 * previous["bytes"]):
-                raise ValueError("Empty or unusually reduced input: " + key)
-            record = {"revision":pin, "sha256":sha, "bytes":len(data), "url":url}
-            if previous.get("sha256") == sha:
-                record = previous
+        sha = digest(data)
+        if source == "locked" and previous["sha256"] != sha:
+            raise ValueError("Pinned input digest mismatch: " + key)
+        baseline = previous.get("bytes", 0)
+        # AdguardTeam/cname-trackers#13 removed Mailgun. Use the reviewed
+        # 7e363934 snapshot size only when migrating the pre-removal lock.
+        if (kind == "cname_mail" and
+                previous.get("sha256") == "8bed16c52917bb685987292444c39d750691c81cd935325523a0a928f5fa7f45"):
+            baseline = 1416673
+        if not data.strip() or len(data) < 0.6 * baseline:
+            raise ValueError(f"Empty or unusually reduced input: {key} ({len(data)} bytes, baseline {baseline})")
+        if kind in ("base", "cname_mail") and sum(
+                bool(valid(h.strip().lower())) for h in data.decode("utf-8-sig").splitlines()
+        ) < (100000 if kind == "base" else 20000):
+            raise ValueError("Insufficient domain entries: " + key)
+        record = {"revision":pin, "sha256":sha, "bytes":len(data), "url":url}
+        if previous.get("sha256") == sha and previous["url"].startswith(GITLAB_RAW) == mirror:
+            record = previous
+        yield key, kind, record, data
+
+def inputs(refresh, old):
+    for repo, (_, files) in INPUTS.items():
+        sources = ["github"] if refresh else []
+        if refresh and repo == HAGEZI:
+            sources.append("gitlab")
+        if not refresh or all(repo + "/" + path in old for path in files):
+            sources.append("locked")
+        for source in sources:
+            try:
+                # Finish the entire repository before yielding or replacing its cache.
+                batch = list(read_snapshot(repo, files, old, source))
+                break
+            except OSError as exc:
+                if source == sources[-1]:
+                    raise
+                print(f"::warning::{repo} ({source}) unavailable: {exc}. Trying {sources[sources.index(source)+1]}.", flush=True)
+        for key, kind, record, data in batch:
+            if CACHE and refresh:
+                target = Path(CACHE) / key
+                target.parent.mkdir(parents=True, exist_ok=True)
+                target.write_bytes(data)
             yield key, kind, record, data.decode("utf-8-sig").splitlines()
 
 def dns_exception(line):
