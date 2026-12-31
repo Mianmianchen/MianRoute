@@ -1,27 +1,27 @@
 {
-  "snapshot_date_utc": "2026-12-27",
+  "snapshot_date_utc": "2026-12-31",
   "sources": [
     {
-      "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/e3ecf06ea1f0fb55d552796dcfc1ac38c73a4bef/wildcard/pro-onlydomains.txt",
-      "sha256": "07255689fe03eac5b5207976b7133d525dd8729069bf5193e8ded1f7fa65eefb",
+      "url": "https://gitlab.com/hagezi/mirror/-/raw/3058e76b882f98f59de30864b0d7be0106aa0d61/dns-blocklists/wildcard/pro-onlydomains.txt",
+      "sha256": "9cf4c5237175de00eebf4e10e90d36d8b03e390f6e2e4fb421d6d7c9639eee5b",
       "url_kind": "immutable_git_revision",
       "immutable_revision_verified": true,
       "snapshot_cache_name": "hagezi.txt",
-      "snapshot_size_bytes": 4813429,
-      "commit": "e3ecf06ea1f0fb55d552796dcfc1ac38c73a4bef"
+      "snapshot_size_bytes": 4886003,
+      "commit": "3058e76b882f98f59de30864b0d7be0106aa0d61"
     },
     {
-      "url": "https://raw.githubusercontent.com/AdguardTeam/AdGuardSDNSFilter/38685ed68d33e45fd4723bd8ef0f5656e92f7a00/Filters/filter.txt",
-      "sha256": "5653609c34a3eb2ee857d910363f0107c7e6c9baabdac6c84614c2a97eddaeb0",
+      "url": "https://raw.githubusercontent.com/AdguardTeam/AdGuardSDNSFilter/07050a3476634652009ea8d472779108b99c086d/Filters/filter.txt",
+      "sha256": "43608fe41901d971e58dae6807b184c7e075814ab62cd8025449e6ce98a4f0ff",
       "url_kind": "immutable_git_revision",
       "immutable_revision_verified": true,
       "snapshot_cache_name": "adguard.txt",
-      "snapshot_size_bytes": 5114107,
-      "commit": "38685ed68d33e45fd4723bd8ef0f5656e92f7a00"
+      "snapshot_size_bytes": 5200728,
+      "commit": "07050a3476634652009ea8d472779108b99c086d"
     }
   ],
   "outputs": {
-    "ads.yaml": "f8874f039e756d490ccce59cc773b6b9c62101808b2893576b589ba0cee71cfd",
+    "ads.yaml": "81011c49a0f24c2cda7a43b15dc3afe3f1678fecbaedaafa731bae18ecb48f10",
     "ads-exceptions.yaml": "7db40459fb24c56d3328463044a623a36e230567a0689bc5562e2dfcd22b4611"
   },
   "notes": [
@@ -34,7 +34,7 @@
     "Generic ad-server rule evidence attributed to The EasyList authors (https://easylist.to/); GPL-3.0-or-later option selected under https://easylist.to/pages/licence.html. Existing HaGeZi and AdGuard notices remain unchanged.",
     "This reviewed China Ads-Union supplement uses primary EasyList China maintainer evidence credited to EasyList China contributors. AdGuard imports the same source; comparison is not independent. Keep exact host scope."
   ],
-  "build_script_sha256": "61af500b1756e5c922a60af1c77b8669e5dc6524cd8ea4bc694d7b6b9da050cf",
+  "build_script_sha256": "341bad9c37ed49dcc962372543f6c90826a2dbf3f47bb00461df6b868fab671b",
   "reproducibility": {
     "cached_inputs_verified": true,
     "rebuild_outputs_match": true,
