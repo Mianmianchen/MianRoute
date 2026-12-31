@@ -23,8 +23,15 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - name: Restore previous verified inputs
+        id: inputs
+        uses: actions/cache/restore@caa296126883cff596d87d8935842f9db880ef25 # v5.1.0
+        with:
+          path: ${{ runner.temp }}/ad-inputs
+          key: ad-inputs-v1-${{ hashFiles('maintenance/ad-sources.lock.json') }}
       - name: Build from immutable upstream snapshots
         env:
+          MIANROUTE_AD_CACHE: ${{ runner.temp }}/ad-inputs
           GH_TOKEN: ${{ github.token }}
         run: |
           python -m pip install --disable-pip-version-check PyYAML==6.0.3
@@ -48,3 +55,9 @@ jobs:
           if git diff --cached --quiet; then exit 0; fi
           git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Refresh verified advertising and privacy domain rules'
           git push origin "HEAD:refs/heads/$GITHUB_REF_NAME"
+      - name: Cache inputs after successful verification and publication
+        if: steps.inputs.outputs.cache-hit != 'true' || steps.inputs.outputs.cache-primary-key != format('ad-inputs-v1-{0}', hashFiles('maintenance/ad-sources.lock.json'))
+        uses: actions/cache/save@caa296126883cff596d87d8935842f9db880ef25 # v5.1.0
+        with:
+          path: ${{ runner.temp }}/ad-inputs
+          key: ad-inputs-v1-${{ hashFiles('maintenance/ad-sources.lock.json') }}
